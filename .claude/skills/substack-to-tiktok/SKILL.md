@@ -289,8 +289,47 @@ set `"max_seconds"` in the storyboard (e.g. 110) for that video only.
 `news` scene options are in `storyboard_reference.md` (`crop`, `highlight`, `kind: "video"`,
 quoted `headline` cards).
 
+### The hook (the first 2–3 seconds decide everything)
+The author's note (Nov 2026): the openings have been too weak. Leading with a fact ("Poverty saw
+its biggest one-year jump ever") is not a hook. The first spoken line has to grab the viewer in
+2–3 seconds, about 8–14 words, and promise something the rest of the video pays off.
+
+Build every hook from one or more of these six types (combining two or three is usually
+strongest). The descriptions say what each type does; write the actual words fresh for every
+article from its own facts, and never reuse a sample phrasing.
+1. **Crystal ball**: a prediction. Where this is heading, what is about to disappear, what
+   will look different in a year or two. Only predictions the article supports (a law that
+   takes effect on a date, a trend the data shows continuing).
+2. **Insider**: the viewer is about to learn something most people don't know: a quiet policy
+   change, a number almost nobody is talking about, a detail buried in a report.
+3. **Lab rat**: the author did the work so the viewer doesn't have to: analyzed every county,
+   mapped every state, read every filing. Use the article's real method ("we mapped all 3,000
+   counties", "I went through 280,000 fundraising emails").
+4. **Expert**: lead with real credibility. Jeremy Ney is a former economic policymaker at the
+   Federal Reserve and the author of The Opportunity Map; American Inequality's data team built
+   the maps. Use only credentials that are true for the post's authors.
+5. **Mirror**: put the viewer in the problem they already feel (rent, a medical bill, a
+   grocery receipt, a commute), as a question or a "you" sentence, and promise the reason why.
+6. **Sledgehammer**: a big, bold, arguable claim stated flatly, the article's thesis at full
+   volume ("X should be free", "Y is the reason Z").
+
+Rules for the hook line:
+- It names a specific number, place or policy, never a vague teaser, and it must be true and
+  supported by the article.
+- It opens a loop the video closes: a number of things to reveal ("three reasons", "one
+  county"), a mystery to answer, or a prediction to back up. Name which scene closes it.
+- The typed headline on the first shot carries the hook's core in 3–6 words.
+- The second shot hits the biggest number (the `surge`), and the article card follows.
+- Always write 3 hook options for the author (each labeled with its types), put the strongest
+  in the storyboard, and list the other two in the reply and in `storyboard.notes`, so the
+  author can swap one in. Store the choice in `storyboard.hook`:
+  `{"types": ["lab rat", "insider"], "line": "…"}`.
+- The hook is the one place the voice rules loosen: a single Mirror question, or an Insider
+  "nobody is talking about this" turn, is allowed in scene 1. Everything after it follows
+  the plain, declarative voice below.
+
 ### Pacing
-- **The first shot lasts under 4.5 seconds**: one short spoken line over the most striking
+- **The first shot lasts under 4.5 seconds**: the hook line (see above) over the most striking
   footage, with the typed headline, and then cut. The second fact of the hook gets its own
   shot (a second clip or photo).
 - **The second shot has to hit as hard as the first.** It carries the hook's biggest number, so
@@ -314,7 +353,7 @@ population" fails). Say "By 2013 they held sixty percent of Congress while makin
 quarter of the population."
 
 Write the narration first, as one paragraph, then split it into scenes. The order is almost always:
-1. The headline contrast in two short sentences, each over its own shot.
+1. The hook (one of the six types above), then the biggest number on its own shot.
 2. One sentence pointing into the story ("We looked at how that happened, starting with the baby boom.").
 3. How it started, with a date and a scale number.
 4. What happened next, beat by beat, each one following from the one before.
@@ -326,8 +365,8 @@ Write the narration first, as one paragraph, then split it into scenes. The orde
 ### The narrative arc (one 90-second story, not a list of stats)
 The author's recurring note: clips can feel like standalone stats. The video has to read as
 one argument that pulls the viewer forward.
-- **Open a question in the first seconds and answer it by the end.** The hook states the
-  most striking fact so it raises a "why" or "how" in the viewer's head (a 20-year gap in
+- **Open a loop in the first seconds and close it by the end.** The hook (see "The hook"
+  above) makes a promise or raises a "why" or "how" in the viewer's head (a 20-year gap in
   life expectancy, insurance rising twice as fast as rent). The middle answers it step by
   step, and the close names what would change it. Before writing, state in one sentence
   what the hook makes the viewer want to know and which scene answers it.
@@ -358,7 +397,7 @@ Example in the right voice (from the generational wealth video):
 ### The author's voice (the checker enforces the first three)
 - **No colons and no dashes.** Join clauses with "and", "while", "since", "so", or start a new sentence.
 - **No question-then-answer setups** ("Millennials? They hold…", "In the seventies? Just one in five.")
-  and no rhetorical questions.
+  and no rhetorical questions, except one Mirror question in the hook line.
 - **No narrator phrases or reveals**: "here's the catch", "but here's the thing", "turns out",
   "the answer", "the truth is", "let's dive in", "you won't believe", "wait". No
   cliffhanger pauses, no one-line dramatic sentences, no "Not X, but Y".

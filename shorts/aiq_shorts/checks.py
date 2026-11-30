@@ -11,6 +11,8 @@ MIN_SECONDS = 45
 FIRST_SCENE_MAX = 4.5    # the opening shot has to move fast
 SCENE_MAX = 8.0          # after that, a new visual at least every ~8s
 
+HOOK_TYPES = {"crystal ball", "insider", "lab rat", "expert", "mirror", "sledgehammer"}
+
 # Phrases that sound like a narrator performing, not the author explaining.
 BANNED = [
     r"here'?s the (catch|thing|kicker|twist|problem)", r"\bbut here'?s\b", r"\bthe catch\b",
@@ -20,6 +22,8 @@ BANNED = [
     r"\bwait\b", r"\bguess what\b", r"\bhere'?s why\b", r"\bhere'?s how\b", r"\bthe kicker\b",
     r"\binsane\b", r"\bwild\b", r"\bmind-?blowing\b",
 ]
+# The hook may promise a reveal ("here's why", "the answer") but still not perform.
+HOOK_OK = [p for p in BANNED if p not in (r"\bhere'?s why\b", r"\bhere'?s how\b", r"\bthe answer\b")]
 
 
 OUTLETS = ["The Washington Post", "Washington Post", "New York Times", "NYT", "Wall Street Journal", "WSJ",
@@ -34,19 +38,26 @@ def _say_lines(spec):
     return [lines] if isinstance(lines, str) else list(lines)
 
 
-def voice_issues(text):
-    """Return a list of reasons a spoken line doesn't sound like the author."""
+def voice_issues(text, hook=False):
+    """Return a list of reasons a spoken line doesn't sound like the author. The hook line
+    (scene 1) may ask one Mirror question or use an Insider turn."""
     out = []
     if ":" in text:
         out.append("uses a colon (say it as one sentence instead)")
     if "—" in text or " - " in text or "–" in text:
         out.append("uses a dash aside (split into two plain sentences)")
     # rhetorical question answered by the narrator ("Millennials? They hold…", "In the seventies? Just…")
-    if re.search(r"\?\s*\S", text):
-        out.append("question followed by its own answer (state it plainly)")
-    if re.match(r"^\s*(\w+\s*){1,3}\?\s*$", text):
-        out.append("one-word dramatic question")
-    for pat in BANNED:
+    if hook:
+        if text.count("?") > 1:
+            out.append("the hook may ask one question at most")
+    else:
+        if re.search(r"\?\s*\S", text):
+            out.append("question followed by its own answer (state it plainly)")
+        if re.match(r"^\s*(\w+\s*){1,3}\?\s*$", text):
+            out.append("one-word dramatic question")
+        if text.rstrip().endswith("?"):
+            out.append("rhetorical question (only the hook line may ask one)")
+    for pat in (HOOK_OK if hook else BANNED):
         if re.search(pat, text, re.I):
             out.append(f"narrator phrase /{pat}/")
     return out
@@ -141,10 +152,20 @@ def check(tl):
                 not any(u.startswith(f"article_{idx:02d}") for u in used):
             warnings.append(f"article_{idx:02d} looks like a map ({cap.strip()[:50]}); maps are usually the best chart to reuse")
 
+    # --- hook: the first line must be built from the six hook types
+    hook = tl.storyboard.get("hook") or {}
+    types_ = {t.lower() for t in hook.get("types", [])}
+    if not types_ or not types_ <= HOOK_TYPES:
+        warnings.append("no hook type recorded; set storyboard.hook = {\"types\": [...], \"line\": ...} "
+                        "using crystal ball, insider, lab rat, expert, mirror or sledgehammer")
+    first = " ".join(_say_lines(scenes[0])) if scenes else ""
+    if len(first.split()) > 16:
+        warnings.append(f"the hook line is {len(first.split())} words; aim for 8-14 so it lands in 2-3 seconds")
+
     # --- voice
     for i, spec in enumerate(scenes):
         for line in _say_lines(spec):
-            for why in voice_issues(line):
+            for why in voice_issues(line, hook=(i == 0)):
                 errors.append(f"scene {i + 1} voice: \"{line}\": {why}")
     return errors, warnings
 
