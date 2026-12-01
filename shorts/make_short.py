@@ -302,7 +302,7 @@ def cmd_tts(a):
     """Voice the script with the author's ElevenLabs voice (the default voiceover)."""
     from aiq_shorts import tts
     pdir = project(a.slug)
-    vo = tts.generate(pdir, voice_id=a.voice)
+    vo = tts.generate(pdir, voice_id=a.voice, only_changed=a.only_changed)
     print(f"ElevenLabs voice: {vo['duration']:.1f}s, {len(vo['cues'])} lines "
           f"({vo['lines_generated']} generated, the rest reused from the cache)")
     tl = engine.Timeline(pdir, quiet=True)
@@ -621,6 +621,8 @@ def main():
     p = sub.add_parser("tts", help="voice the script with the author's ElevenLabs voice (the default voiceover)")
     p.add_argument("slug")
     p.add_argument("--voice", help="ElevenLabs voice ID (default: assets/voice.json)")
+    p.add_argument("--only-changed", action="store_true",
+                   help="regenerate only lines whose own text changed (keep neighbours' cached takes)")
     p.set_defaults(fn=cmd_tts)
 
     p = sub.add_parser("phone", help="re-make the phone copy (<slug>_phone.mp4, under 14 MB) of the last render")

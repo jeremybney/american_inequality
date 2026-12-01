@@ -90,8 +90,10 @@ def _ff(*args):
     subprocess.run([M.ffmpeg_exe(), "-y", "-loglevel", "error", *args], check=True)
 
 
-def line_audio(text, prev, nxt, cfg, cache_dir):
-    """(wav path, speech start, speech end) for one line, from cache or ElevenLabs."""
+def line_audio(text, prev, nxt, cfg, cache_dir, reuse_text=False):
+    """(wav path, speech start, speech end) for one line, from cache or ElevenLabs. With
+    reuse_text, an unchanged line keeps its cached take even if a neighbour changed (the
+    neighbours only nudge the delivery), so a one-line edit bills one line."""
     body = {"text": spoken(text, cfg), "model_id": cfg["model_id"], "voice_settings": cfg["voice_settings"]}
     if prev:
         body["previous_text"] = spoken(prev, cfg)
@@ -99,6 +101,13 @@ def line_audio(text, prev, nxt, cfg, cache_dir):
         body["next_text"] = spoken(nxt, cfg)
     key = hashlib.sha1(json.dumps([cfg["voice_id"], body], sort_keys=True).encode()).hexdigest()[:16]
     wav, meta = cache_dir / f"{key}.wav", cache_dir / f"{key}.json"
+    if reuse_text and not (wav.exists() and meta.exists()):
+        for old in cache_dir.glob("*.json"):
+            m = json.loads(old.read_text())
+            if m.get("text") == text and m.get("spoken", spoken(text, cfg)) == spoken(text, cfg) \
+                    and old.with_suffix(".wav").exists():
+                wav, meta = old.with_suffix(".wav"), old
+                break
     if not (wav.exists() and meta.exists()):
         r = _post(f"/text-to-speech/{cfg['voice_id']}/with-timestamps?output_format=mp3_44100_128", body)
         mp3 = cache_dir / f"{key}.mp3"
@@ -111,7 +120,8 @@ def line_audio(text, prev, nxt, cfg, cache_dir):
         chars = al.get("characters") or []
         # first and last spoken (non-space) character
         idx = [k for k, c in enumerate(chars) if c.strip()] or [0]
-        meta.write_text(json.dumps({"start": starts[idx[0]], "end": ends[idx[-1]], "text": text}))
+        meta.write_text(json.dumps({"start": starts[idx[0]], "end": ends[idx[-1]], "text": text,
+                                    "spoken": body["text"]}))
         fresh = True
     else:
         fresh = False
@@ -125,7 +135,7 @@ def _dur(wav):
         return w.getnframes() / w.getframerate()
 
 
-def generate(project_dir, voice_id=None, progress=True):
+def generate(project_dir, voice_id=None, progress=True, only_changed=False):
     """Speak every `say` line with the house voice and store the cues in the storyboard."""
     import wave
     project_dir = Path(project_dir)
@@ -146,11 +156,13 @@ def generate(project_dir, voice_id=None, progress=True):
             lines.append(text)
             keys.append((i, j))
     rate, gap = 48000, cfg["gap"]
-    pieces, cues, t, made = [], [], 0.15, 0
+    pieces, cues, t, made, used = [], [], 0.15, 0, set()
     for n, text in enumerate(lines):
         wav, s, e, fresh = line_audio(text, lines[n - 1] if n else None,
-                                      lines[n + 1] if n + 1 < len(lines) else None, cfg, cache_dir)
+                                      lines[n + 1] if n + 1 < len(lines) else None, cfg, cache_dir,
+                                      reuse_text=only_changed)
         made += fresh
+        used.add(wav.stem)
         with wave.open(str(wav)) as w:
             frames = w.readframes(w.getnframes())
         # keep the spoken part plus a breath either side, so the pause between lines is `gap`
@@ -185,7 +197,7 @@ def generate(project_dir, voice_id=None, progress=True):
             body["next_text"] = spoken(lines[n + 1], cfg)
         live.add(hashlib.sha1(json.dumps([cfg["voice_id"], body], sort_keys=True).encode()).hexdigest()[:16])
     for f in cache_dir.iterdir():
-        if f.stem not in live:
+        if f.stem not in live and f.stem not in used:
             f.unlink()
     sb["voiceover"] = {
         "source": "elevenlabs", "voice_id": cfg["voice_id"], "model_id": cfg["model_id"],

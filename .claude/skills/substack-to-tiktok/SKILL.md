@@ -111,6 +111,8 @@ line's cue from the returned character timestamps, so captions and reveals land 
   their neighbours, which shape the delivery) are regenerated and billed. After script edits
   on an already-voiced video, ask before regenerating (or regenerate when the author's request
   includes the audio); the author never needs to re-record.
+- **For a small fix to one line** (a comma, one word), run `tts <slug> --only-changed`: it
+  regenerates only the edited line and keeps the neighbours' cached takes, so it bills one line.
 - Listen for misreadings in the render (acronyms, state abbreviations, years, "$34,518").
   Fix them with `pronounce` rather than by changing the caption text.
 - The queue item's `final_video.voiced` is true for an ElevenLabs render too.

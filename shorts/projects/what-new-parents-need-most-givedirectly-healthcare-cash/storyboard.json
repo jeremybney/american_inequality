@@ -101,7 +101,7 @@
       ],
       "source": "JAMA Pediatrics (2021-2024)",
       "say": [
-        "A decade after Flint, Michigan was hit with a water crisis, babies were still dying at astronomically high rates."
+        "A decade after Flint, Michigan, was hit with a water crisis, babies were still dying at astronomically high rates."
       ]
     },
     {
@@ -349,7 +349,7 @@
     "file": "voiceover_tts.wav",
     "clean": "voiceover_tts.wav",
     "mix": "voiceover_tts.wav",
-    "duration": 88.41,
+    "duration": 89.34,
     "cues": [
       {
         "scene": 0,
@@ -364,107 +364,107 @@
         "line": 0,
         "text": "and it offers a powerful lesson for new parents.",
         "start": 3.449,
-        "end": 6.05,
+        "end": 5.91,
         "matched": 1.0
       },
       {
         "scene": 2,
         "line": 0,
-        "text": "A decade after Flint, Michigan was hit with a water crisis, babies were still dying at astronomically high rates.",
-        "start": 6.47,
-        "end": 12.275,
+        "text": "A decade after Flint, Michigan, was hit with a water crisis, babies were still dying at astronomically high rates.",
+        "start": 6.331,
+        "end": 12.786,
         "matched": 1.0
       },
       {
         "scene": 3,
         "line": 0,
         "text": "As a former economic policymaker at the Fed, I've seen a lot of anti-poverty programs, and the one Flint introduced is one of the strongest I've ever seen.",
-        "start": 12.695,
-        "end": 20.45,
+        "start": 13.206,
+        "end": 21.379,
         "matched": 1.0
       },
       {
         "scene": 4,
         "line": 0,
         "text": "It's called Rx Kids. Mothers get $1,500 during pregnancy and $500 a month after birth, with no strings attached.",
-        "start": 20.87,
-        "end": 28.068,
+        "start": 21.799,
+        "end": 28.997,
         "matched": 1.0
       },
       {
         "scene": 5,
         "line": 0,
         "text": "Before it launched, Flint's newborn death rate was more than twice the rest of Michigan's. Within a year the gap had disappeared.",
-        "start": 28.489,
-        "end": 34.898,
+        "start": 29.417,
+        "end": 35.826,
         "matched": 1.0
       },
       {
         "scene": 6,
         "line": 0,
         "text": "The benefits spread across the region. Preterm births, low birth weight and NICU stays all fell. For parents, evictions dropped 91%.",
-        "start": 35.317,
-        "end": 42.655,
+        "start": 36.246,
+        "end": 43.584,
         "matched": 1.0
       },
       {
         "scene": 7,
         "line": 0,
         "text": "Direct cash is a life saver. The data shows that most parents spent the money on baby supplies, food, utilities and rent.",
-        "start": 43.075,
-        "end": 49.205,
+        "start": 44.004,
+        "end": 50.134,
         "matched": 1.0
       },
       {
         "scene": 8,
         "line": 0,
         "text": "But Flint isn't alone in its benefits. In Kenya, a one-time $1,000 cash transfer cut infant deaths by 48% and raised hospital births by 45%.",
-        "start": 49.625,
-        "end": 58.634,
+        "start": 50.554,
+        "end": 59.563,
         "matched": 1.0
       },
       {
         "scene": 9,
         "line": 0,
         "text": "Timing matters most. The benefits almost disappeared when the money came more than three months after birth.",
-        "start": 59.054,
-        "end": 64.116,
+        "start": 59.983,
+        "end": 65.045,
         "matched": 1.0
       },
       {
         "scene": 10,
         "line": 0,
         "text": "Since 2024, Rx Kids has sent more than $43 million to families and supported about 9,000 babies across Michigan.",
-        "start": 64.536,
-        "end": 71.92,
+        "start": 65.465,
+        "end": 72.849,
         "matched": 1.0
       },
       {
         "scene": 11,
         "line": 0,
         "text": "The evidence keeps growing that cash at the right moment helps mothers thrive and is one of the most powerful lifelines for economic mobility.",
-        "start": 72.34,
-        "end": 78.749,
+        "start": 73.269,
+        "end": 79.678,
         "matched": 1.0
       },
       {
         "scene": 12,
         "line": 0,
         "text": "That's why I'm partnering with GiveDirectly to bring this same program of direct cash to young parents in Rwanda.",
-        "start": 79.169,
-        "end": 84.881,
+        "start": 80.098,
+        "end": 85.81,
         "matched": 1.0
       },
       {
         "scene": 13,
         "line": 0,
         "text": "You can read the full story on American Inequality.",
-        "start": 85.301,
-        "end": 87.995,
+        "start": 86.23,
+        "end": 88.924,
         "matched": 1.0
       }
     ],
-    "lines_generated": 14
+    "lines_generated": 3
   },
   "music": {
     "off": true,
