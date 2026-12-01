@@ -1,0 +1,59 @@
+{
+  "cover.jpg": {
+    "credit": "Image: American Inequality",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png"
+  },
+  "article_01.png": {
+    "credit": "Chart: American Inequality",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png"
+  },
+  "article_02.png": {
+    "credit": "Teagan holds her newborn baby, Audrina, at a recovery house where she lives temporarily. - Source: Planet Detroit",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/d539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png"
+  },
+  "article_03.png": {
+    "credit": "Chart: American Inequality",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/893366e6-2418-442d-80c5-80ef1f290e99_732x438.png"
+  },
+  "article_04.png": {
+    "credit": "Chart: American Inequality",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png"
+  },
+  "article_05.png": {
+    "credit": "Most parents spend the additional cash on baby supplies, food, utilities, and ensuring they don\u2019t fall behind on rent. S",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/eda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png"
+  },
+  "article_06.png": {
+    "credit": "Chart: American Inequality",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/efa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png"
+  },
+  "news_sci.png": {
+    "credit": "Screenshot: Science News",
+    "url": "https://sciencenews.org/article/newborn-cash-support-survival",
+    "headline": "Newborn survival improves when families receive financial support"
+  },
+  "newborn.mp4": {
+    "credit": "Video: AlexKopeykin (Pixabay)",
+    "url": "https://pixabay.com/videos/id-66601/"
+  },
+  "nicu.mp4": {
+    "credit": "Video: AlexKopeykin (Pixabay)",
+    "url": "https://pixabay.com/videos/id-66598/"
+  },
+  "father.mp4": {
+    "credit": "Video: Joko_Narimo (Pixabay)",
+    "url": "https://pixabay.com/videos/id-148538/"
+  },
+  "pregnant.mp4": {
+    "credit": "Video: Eaktas06 (Pixabay)",
+    "url": "https://pixabay.com/videos/id-169589/"
+  },
+  "flint.jpg": {
+    "credit": "Photo: WMrapids, CC0 (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Flint,_Michigan.jpg"
+  },
+  "rwanda.jpg": {
+    "credit": "Photo: Adam Jones, Ph.D., CC BY-SA 3.0 (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Woman_with_Baby_-_Karongi-Kibuye_-_Western_Rwanda.jpg"
+  }
+}

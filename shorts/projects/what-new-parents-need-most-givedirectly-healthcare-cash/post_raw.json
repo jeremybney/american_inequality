@@ -1,0 +1,547 @@
+{
+  "audience": "everyone",
+  "audience_before_archived": null,
+  "canonical_url": "https://americaninequality.substack.com/p/what-new-parents-need-most-givedirectly-healthcare-cash",
+  "default_comment_sort": null,
+  "editor_v2": false,
+  "exempt_from_archive_paywall": false,
+  "free_unlock_required": false,
+  "id": 226381076,
+  "podcast_art_url": null,
+  "podcast_duration": null,
+  "podcast_preview_upload_id": null,
+  "podcast_upload_id": null,
+  "podcast_url": null,
+  "post_date": "2026-12-01T12:21:28.628Z",
+  "updated_at": "2026-12-01T12:21:54.401Z",
+  "publication_id": 267573,
+  "search_engine_description": null,
+  "search_engine_title": null,
+  "section_id": null,
+  "should_send_free_preview": false,
+  "show_guest_bios": true,
+  "slug": "what-new-parents-need-most-givedirectly-healthcare-cash",
+  "social_title": null,
+  "subtitle": "From Flint to Rwanda, an unconditional cash transfer program cut infant deaths in half. Here\u2019s how to expand it. ",
+  "teaser_post_eligible": true,
+  "title": "What New Parents Need Most",
+  "type": "newsletter",
+  "video_upload_id": null,
+  "write_comment_permissions": "subscribers",
+  "meter_type": "none",
+  "live_stream_id": null,
+  "is_published": true,
+  "restacks": 6,
+  "reactions": {
+    "\u2764": 12
+  },
+  "top_exclusions": [],
+  "pins": [],
+  "section_pins": [],
+  "has_shareable_clips": false,
+  "previous_post_slug": "the-people-who-feed-us-are-on-their",
+  "next_post_slug": null,
+  "cover_image": "https://substackcdn.com/image/fetch/$s_!wtUH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png",
+  "cover_image_is_square": false,
+  "cover_image_is_explicit": false,
+  "videoUpload": null,
+  "podcastFields": {
+    "post_id": 226381076,
+    "podcast_episode_number": null,
+    "podcast_season_number": null,
+    "podcast_episode_type": null,
+    "should_syndicate_to_other_feed": null,
+    "syndicate_to_section_id": null,
+    "hide_from_feed": false,
+    "free_podcast_url": null,
+    "free_podcast_duration": null,
+    "preview_contains_ad": false,
+    "was_imported_self_serve_sync": false,
+    "draft_free_podcast_url": null,
+    "draft_free_podcast_duration": null
+  },
+  "podcastUpload": null,
+  "podcastPreviewUpload": null,
+  "voiceover_upload_id": null,
+  "voiceoverUpload": null,
+  "has_voiceover": false,
+  "description": "From Flint to Rwanda, an unconditional cash transfer program cut infant deaths in half. Here\u2019s how to expand it.",
+  "body_html": "<p>The surest way to change a child\u2019s future is to keep their parents alive. Children who lose a parent to early death have <a href=\"https://pubmed.ncbi.nlm.nih.gov/24656576/\">higher rates</a> of anxiety, depression, PTSD, suicidal ideation, and increase risk of alcohol and substance use disorders. These children then have an <a href=\"https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E1F01687BEDD01DAA97F73F8EEE45992/S0033291719001193a.pdf/div-class-title-self-harm-and-violent-criminality-linked-with-parental-death-during-childhood-div.pdf\">increased risk</a> of a violent criminal conviction, are more likely to <a href=\"https://www.demogr.mpg.de/papers/working/wp-2021-007.pdf\">live in poverty</a>, and face a much higher risk of dying early themselves.</p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://www.givedirectly.org/substackers2026?ref=americaninequality2026&quot;,&quot;text&quot;:&quot;DONATE TODAY&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://www.givedirectly.org/substackers2026?ref=americaninequality2026\"><span>DONATE TODAY</span></a></p><p><strong>This year, I\u2019m excited to partner with <a href=\"https://www.givedirectly.org/substackers2026?ref=americaninequality2026\">GiveDirectly</a> to fundraise for anti-poverty programs and direct cash giving that will directly support young parents in Rwanda.</strong> The program is one of the strongest <a href=\"https://jamanetwork.com/journals/jamapediatrics/fullarticle/10.1001/jamapediatrics.2026.1602?guestAccessKey=52646ed2-1a65-46bf-855f-fe86b66ab60e&amp;utm_source=For_The_Media&amp;utm_medium=referral&amp;utm_campaign=ftm_links&amp;utm_content=tfl&amp;utm_term=050726\">evidence-based</a> interventions I\u2019ve ever seen. Every dollar offers a lifeline that not only keeps parents alive, but also ensures that every child has a brighter future. I have seen first-hand how powerful these programs can be which is why I couldn\u2019t be more proud to join a group of authors including <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Matthew Yglesias&quot;,&quot;id&quot;:580004,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/20964455-401a-494d-a8ef-9835b34e9809_3024x3024.png&quot;,&quot;uuid&quot;:&quot;011b6b06-045e-414f-b63f-a311b3ca7db9&quot;}\" data-component-name=\"MentionToDOM\"></span>, <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Larry Kotlikoff&quot;,&quot;id&quot;:16067043,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/43a3b4f8-5f9d-4ca7-a9ed-7bb469a1e952_300x300.jpeg&quot;,&quot;uuid&quot;:&quot;34ccbd53-44c0-4f0d-b691-c8e83917f19b&quot;}\" data-component-name=\"MentionToDOM\"></span>, <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Jerusalem Demsas&quot;,&quot;id&quot;:18091829,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://substackcdn.com/image/fetch/$s_!mUCJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a7f11f8-2de9-48db-950e-16e2617f4de3_1168x1168.jpeg&quot;,&quot;uuid&quot;:&quot;dd6dc49f-0c62-48b8-803f-c2ab0b3529c9&quot;}\" data-component-name=\"MentionToDOM\"></span>, <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Emily Amick&quot;,&quot;id&quot;:96993946,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6393d77a-c135-4abe-8e5e-b983fa3c7f25_2048x1363.jpeg&quot;,&quot;uuid&quot;:&quot;97dd3578-bb0e-45ed-8071-3e2175fb202a&quot;}\" data-component-name=\"MentionToDOM\"></span>, <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Elif Batuman&quot;,&quot;id&quot;:8351815,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://substackcdn.com/image/fetch/$s_!xpVM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff82869de-edc4-43be-ae1f-0cc6c4c56c75_285x287.jpeg&quot;,&quot;uuid&quot;:&quot;95809b44-22b7-4dfc-879a-7c28026fe0dc&quot;}\" data-component-name=\"MentionToDOM\"></span>, and <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Jess Craven&quot;,&quot;id&quot;:1960372,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/76ab7f9f-81ac-4ce7-9357-0b2e54bd9ea3_1304x1304.jpeg&quot;,&quot;uuid&quot;:&quot;0b052497-2d45-433a-9940-a55bc0f3e1a8&quot;}\" data-component-name=\"MentionToDOM\"></span> in these efforts.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!wtUH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!wtUH!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 424w, https://substackcdn.com/image/fetch/$s_!wtUH!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 848w, https://substackcdn.com/image/fetch/$s_!wtUH!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 1272w, https://substackcdn.com/image/fetch/$s_!wtUH!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 1456w\" sizes=\"100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!wtUH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png\" width=\"1020\" height=\"613\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:613,&quot;width&quot;:1020,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:true,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!wtUH!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 424w, https://substackcdn.com/image/fetch/$s_!wtUH!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 848w, https://substackcdn.com/image/fetch/$s_!wtUH!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 1272w, https://substackcdn.com/image/fetch/$s_!wtUH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f30cbe1-e40d-4e1c-a7b0-6858d56d7e64_1020x613.png 1456w\" sizes=\"100vw\" fetchpriority=\"high\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><a href=\"https://www.theguardian.com/us-news/2024/apr/25/flint-michigan-child-poverty\">Teagan Medlin</a>, 25, remembers showering in the discolored Flint water when she was a teenager and has always wondered how it might have affected her. She spent years working at the Dollar Store in Flint, but when she fell sick during her pregnancy, she lost her job. She was struggling to make enough to afford food and new clothes for her two other children, and soon her life began falling apart. When her baby arrived, she used her food stamp benefits on bottled water deliveries from Walmart to use as the water in her formula bottles. For her first months, Teagan relied on the infant\u2019s father to bathe her at his home outside the city.</p><p>On top of all the financial, physical, and operational difficulties of being a single mother and new mother once, Teagan also suffers from <a href=\"https://www.instagram.com/p/C68yXXFvK94/\">anxiety and depression</a>. The pressures of trying to raise a baby on her own and take care of her family were almost too much for her.</p><p>For her, the Rx Kids program was a life saver.</p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://americaninequality.substack.com/subscribe?&quot;,&quot;text&quot;:&quot;Subscribe now&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://americaninequality.substack.com/subscribe?\"><span>Subscribe now</span></a></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!Ot7t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!Ot7t!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 424w, https://substackcdn.com/image/fetch/$s_!Ot7t!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 848w, https://substackcdn.com/image/fetch/$s_!Ot7t!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 1272w, https://substackcdn.com/image/fetch/$s_!Ot7t!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 1456w\" sizes=\"100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!Ot7t!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png\" width=\"1456\" height=\"970\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/d539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:970,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!Ot7t!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 424w, https://substackcdn.com/image/fetch/$s_!Ot7t!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 848w, https://substackcdn.com/image/fetch/$s_!Ot7t!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 1272w, https://substackcdn.com/image/fetch/$s_!Ot7t!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd539f6c7-e990-4cfa-86a1-e608d98b08f3_1568x1045.png 1456w\" sizes=\"100vw\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\"><em>Teagan holds her newborn baby, Audrina, at a recovery house where she lives temporarily. - Source: <a href=\"https://planetdetroit.org/2024/05/ten-years-flint-water-crisis-distrust-anger/\">Planet Detroit</a></em></figcaption></figure></div><h1><strong>Cash is Medicine</strong></h1><p>Rx Kids is the nation\u2019s first community-wide prenatal and infant cash prescription program, providing direct, unconditional financial support to pregnant mothers and new families. During pregnancy mothers receive a one-time payment of $1,500 and after birth they receive $500 per month for an infant\u2019s first 6 to 12 months. The money is \u201cno strings attached\u201d and can be used for any family need, such as rent, groceries, diapers, transportation, or medical bills.</p><p>Rx kids produced a <a href=\"https://pubmed.ncbi.nlm.nih.gov/40934444/\">14-percentage-point</a> reduction in mothers screening positive for postpartum depression. Similar studies have found that when a single mother received $1,000 in cash, it reduced her severe psychological distress by <a href=\"https://onlinelibrary.wiley.com/doi/10.1002/pam.22481\">8.4%</a>.</p><p>Before Rx Kids launched, Flint\u2019s neonatal mortality rate was more than twice that of the rest of Michigan, at 10.2 versus 4.0 deaths per 1,000 live births. 59% of Flint residents live in poverty. But in 2025, one year <em>after</em> the launch of Rx Kids in Flint, the <strong>neonatal mortality rate fell by 50%</strong>, to 5.1 deaths per 1,000 live births, while the rest of the state remained virtually unchanged at 3.9. A study published in <a href=\"https://jamanetwork.com/journals/jamapediatrics/fullarticle/2856090\">JAMA Pediatrics</a><em> </em>found that <em>early</em> neonatal mortality\u2014<strong>the death of an infant within the first 7 days of life\u2014fell by 74%.</strong></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!Ack6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!Ack6!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 424w, https://substackcdn.com/image/fetch/$s_!Ack6!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 848w, https://substackcdn.com/image/fetch/$s_!Ack6!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 1272w, https://substackcdn.com/image/fetch/$s_!Ack6!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!Ack6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png\" width=\"732\" height=\"438\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/893366e6-2418-442d-80c5-80ef1f290e99_732x438.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:438,&quot;width&quot;:732,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!Ack6!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 424w, https://substackcdn.com/image/fetch/$s_!Ack6!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 848w, https://substackcdn.com/image/fetch/$s_!Ack6!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 1272w, https://substackcdn.com/image/fetch/$s_!Ack6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F893366e6-2418-442d-80c5-80ef1f290e99_732x438.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>This 50% drop is an incredible shift for a community where <a href=\"https://datausa.io/profile/geo/flint-mi\">1 in 3</a> families lives in poverty, the median household income is just $62,000, and the community is still reeling from a 2014 water crisis in which <a href=\"https://www.nrdc.org/stories/flint-water-crisis-everything-you-need-know\">9,000 children</a> were supplied with lead-contaminated water for 18 months.</p><p>The benefits went beyond infant mortality and improved a range of childhood and parental health factors. Flint experienced an estimated <a href=\"https://rxkids.org/reductions-neonatal-mortality/\">18%</a> reduction in preterm births, a 27% reduction in low birth weight, and a 29% reduction in NICU admissions, and generated an estimated <a href=\"https://rxkids.org/new-research-shows-cash-for-moms-and-babies-improves-health-stabilizes-families-and-saves-millions/\">$6.2 million</a> in healthcare savings. Rx Kids mothers were less likely to engage in high-risk behaviors, such as smoking during pregnancy. <strong>One of the most powerful predictors of a child\u2019s future is whether their parents live to raise them.</strong></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!fvz7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!fvz7!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 424w, https://substackcdn.com/image/fetch/$s_!fvz7!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 848w, https://substackcdn.com/image/fetch/$s_!fvz7!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 1272w, https://substackcdn.com/image/fetch/$s_!fvz7!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!fvz7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png\" width=\"1456\" height=\"466\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:466,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!fvz7!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 424w, https://substackcdn.com/image/fetch/$s_!fvz7!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 848w, https://substackcdn.com/image/fetch/$s_!fvz7!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 1272w, https://substackcdn.com/image/fetch/$s_!fvz7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60e86529-6348-4e48-bdfa-1f16559f3441_1568x502.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>The broader community saw overwhelming benefits as well. Researchers <a href=\"https://ajph.aphapublications.org/doi/10.2105/AJPH.2025.308244\">identified</a> that Rx kids nearly eliminated evictions, with a 91% decrease for participating mothers, reduced rent and mortgage debt by over $1,000 on average, and improved nutritional access. Mental health outcomes also improved, with postpartum depression screenings dropping by 14 percentage points. </p><p>Since launching in Flint in 2024, Rx Kids has prescribed more than <a href=\"https://rxkids.org/rx-kids-participant-survey-results-may-2026/\">$43 million</a> directly to families, reaching over 12,000 participants and supporting approximately 9,000 babies across the state.</p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://www.givedirectly.org/substackers2026?ref=americaninequality2026&quot;,&quot;text&quot;:&quot;SEND SUPPORT TO NEW MOTHERS&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://www.givedirectly.org/substackers2026?ref=americaninequality2026\"><span>SEND SUPPORT TO NEW MOTHERS</span></a></p><p><a href=\"https://bridgemi.com/michigan-health-watch/michigans-55m-experiment-guaranteed-income-begins-flint-moms/\">Teagan</a> explained that she plans to spend her money on getting her driver\u2019s license and a car to get to doctor\u2019s appointments. \u201cI\u2019ll need to get my kids where they need to go, to their appointments,\u201d Teagan said. When Teagan was pregnant with her first daughter, she had to rely on the help of others to get to the doctor. Her first baby was born 10 weeks premature. </p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!udJ1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!udJ1!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 424w, https://substackcdn.com/image/fetch/$s_!udJ1!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 848w, https://substackcdn.com/image/fetch/$s_!udJ1!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 1272w, https://substackcdn.com/image/fetch/$s_!udJ1!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!udJ1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png\" width=\"957\" height=\"549\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/eda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:549,&quot;width&quot;:957,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!udJ1!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 424w, https://substackcdn.com/image/fetch/$s_!udJ1!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 848w, https://substackcdn.com/image/fetch/$s_!udJ1!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 1272w, https://substackcdn.com/image/fetch/$s_!udJ1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feda5bbb2-0675-401b-ab76-c1244fea662b_957x549.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\"><em>Most parents spend the additional cash on baby supplies, food, utilities, and ensuring they don\u2019t fall behind on rent. </em>Source - <a href=\"https://rxkids.org/rx-kids-survey-results-november-2024/\">RxKids</a></figcaption></figure></div><h1><strong>Investing in the Lives of Young Parents and Children</strong></h1><p>A simple cash program in Flint for new mothers cut infant mortality by 50 percent \u2014 Now I\u2019m excited to be bringing it to Rwanda with this new campaign. </p><p><a href=\"https://www.givedirectly.org/gdresearch/#research-card-impact-of-1000-cash-transfers-on-child-mortality-in-kenya\">A randomized study</a> in Kenya found that a one-time $1,000 cash transfer to 10,500 families reduced infant deaths by 48%, with the biggest gains for mothers living near health facilities. The cash helped women afford prenatal care and avoid heavy work late in pregnancy, leading to better health for both mothers and newborns. When the researchers compared these initial results to over 100,000 births across the country, they found that cash not only cut infant mortality in half, but it also increased hospital deliveries by 45%. Notably, the parental and childhood benefits almost completely disappeared if that money was given more than 3 months after birth.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!gGqz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!gGqz!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 424w, https://substackcdn.com/image/fetch/$s_!gGqz!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 848w, https://substackcdn.com/image/fetch/$s_!gGqz!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 1272w, https://substackcdn.com/image/fetch/$s_!gGqz!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!gGqz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png\" width=\"657\" height=\"442\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/efa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:442,&quot;width&quot;:657,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!gGqz!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 424w, https://substackcdn.com/image/fetch/$s_!gGqz!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 848w, https://substackcdn.com/image/fetch/$s_!gGqz!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 1272w, https://substackcdn.com/image/fetch/$s_!gGqz!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefa676bc-7eeb-4c7c-809e-81e319f12bab_657x442.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>Outside of America, the benefits of direct cash giving extend well beyond the physical health of newborns too. In India, a maternal cash-transfer program was associated with an <a href=\"https://pubmed.ncbi.nlm.nih.gov/27387651/?utm_source=chatgpt.com\">8.5%</a> reduction in depressive symptoms and a 36% reduction in moderate depression among mothers. In Nigeria, researchers found that a maternal cash-transfer program reduced the likelihood of postpartum depression by <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9291569/?utm_source=chatgpt.com\">24%</a>. </p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://www.givedirectly.org/substackers2026?ref=americaninequality2026&quot;,&quot;text&quot;:&quot;DONATE TO GIVEDIRECTLY&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://www.givedirectly.org/substackers2026?ref=americaninequality2026\"><span>DONATE TO GIVEDIRECTLY</span></a></p><p>Poverty places enormous strain on new parents, often at the very moment they are expected to care for another human being. Cash cannot solve every problem a mother faces, but it can relieve some of the most immediate pressures that make those problems overwhelming.</p><p>The money raised through this campaign will help provide direct cash to young parents in Rwanda, giving families the means to afford food, healthcare, transportation, and the necessities of caring for a newborn. The evidence is increasingly clear that cash delivered at the right moment can reduce stress, help mothers access medical care, and give children a healthier start in life.</p><p>If you are able to give, <a href=\"https://www.givedirectly.org/substackers2026?ref=americaninequality2026\">I hope you will join us.</a></p><div id=\"youtube2-m7x-zNnatAM\" class=\"youtube-wrap\" data-attrs=\"{&quot;videoId&quot;:&quot;m7x-zNnatAM&quot;,&quot;startTime&quot;:null,&quot;endTime&quot;:null}\" data-component-name=\"Youtube2ToDOM\"><div class=\"youtube-inner\"><iframe src=\"https://www.youtube-nocookie.com/embed/m7x-zNnatAM?rel=0&amp;autoplay=0&amp;showinfo=0&amp;enablejsapi=0\" frameborder=\"0\" loading=\"lazy\" gesture=\"media\" allow=\"autoplay; fullscreen\" allowautoplay=\"true\" allowfullscreen=\"true\" width=\"728\" height=\"409\"></iframe></div></div><p>In my upcoming book, <a href=\"https://www.theopportunitymap.com/\">The Opportunity Map</a>, I write a lot about healthcare, the importance of keeping young parents alive, and what towns across the US have done to meet the very specific needs of their communities. Supporting this cohort is incredibly important to me. I\u2019ve seen what happens when children are born without parents to raise them and when grandparents are stuck having to take on responsibilities that they cannot maintain.  </p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://www.theopportunitymap.com/#preorder&quot;,&quot;text&quot;:&quot;Pre-Order the Book&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://www.theopportunitymap.com/#preorder\"><span>Pre-Order the Book</span></a></p><div class=\"subscription-widget-wrap-editor\" data-attrs=\"{&quot;url&quot;:&quot;https://americaninequality.substack.com/subscribe?&quot;,&quot;text&quot;:&quot;Subscribe&quot;,&quot;language&quot;:&quot;en&quot;}\" data-component-name=\"SubscribeWidgetToDOM\"><div class=\"subscription-widget show-subscribe\"><div class=\"preamble\"><p class=\"cta-caption\">American Inequality is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.</p></div><form class=\"subscription-widget-subscribe\"><input type=\"email\" class=\"email-input\" name=\"email\" placeholder=\"Type your email\u2026\" tabindex=\"-1\"><input type=\"submit\" class=\"button primary\" value=\"Subscribe\"><div class=\"fake-input-wrapper\"><div class=\"fake-input\"></div><div class=\"fake-button\"></div></div></form></div></div>",
+  "has_dynamic_content": false,
+  "truncated_body_text": "The surest way to change a child\u2019s future is to keep their parents alive. Children who lose a parent to early death have higher rates of anxiety, depression, PTSD, suicidal ideation, and increase risk of alcohol and substance use disorders. These children then have an",
+  "wordcount": 1252,
+  "post_preview_limit": null,
+  "language": "en",
+  "postTags": [
+    {
+      "id": "41395506-40bd-4270-b6fb-1d7d96acce88",
+      "publication_id": 267573,
+      "name": "U.S. Politics",
+      "slug": "us-politics",
+      "hidden": false
+    },
+    {
+      "id": "45d23bee-1b3a-4c0b-96d7-74424f844681",
+      "publication_id": 267573,
+      "name": "Inequality",
+      "slug": "inequality",
+      "hidden": false
+    },
+    {
+      "id": "5ab1c0f4-ac15-40d0-a760-05eae3c1a402",
+      "publication_id": 267573,
+      "name": "GIveDirectly",
+      "slug": "givedirectly",
+      "hidden": false
+    },
+    {
+      "id": "713eea61-8117-4fdd-80da-0fd4e458a16e",
+      "publication_id": 267573,
+      "name": "Healthcare",
+      "slug": "healthcare",
+      "hidden": false
+    },
+    {
+      "id": "a73cfad7-e456-40b0-a711-9731f8b888bb",
+      "publication_id": 267573,
+      "name": "New Parent",
+      "slug": "new-parent",
+      "hidden": false
+    },
+    {
+      "id": "d0d9619c-35d0-42d2-b436-2353718c0c26",
+      "publication_id": 267573,
+      "name": "business",
+      "slug": "business",
+      "hidden": false
+    },
+    {
+      "id": "d94ce50d-001f-4f97-9464-6a2495038c7d",
+      "publication_id": 267573,
+      "name": "Direct Cash",
+      "slug": "direct-cash",
+      "hidden": false
+    }
+  ],
+  "postCountryBlocks": [],
+  "disable_drop_cap": false,
+  "cover_image_crop": null,
+  "headlineTest": null,
+  "coverImagePalette": {
+    "Vibrant": {
+      "rgb": [
+        105.20979020979016,
+        149.79020979020984,
+        137.30769230769235
+      ],
+      "population": 0
+    },
+    "DarkVibrant": {
+      "rgb": [
+        54.7090909090909,
+        77.8909090909091,
+        71.40000000000002
+      ],
+      "population": 0
+    },
+    "LightVibrant": {
+      "rgb": [
+        177.1090909090909,
+        200.2909090909091,
+        193.80000000000004
+      ],
+      "population": 0
+    },
+    "Muted": {
+      "rgb": [
+        136,
+        136,
+        136
+      ],
+      "population": 18
+    },
+    "DarkMuted": {
+      "rgb": [
+        63.125874125874105,
+        89.87412587412588,
+        82.3846153846154
+      ],
+      "population": 0
+    },
+    "LightMuted": {
+      "rgb": [
+        171,
+        196,
+        189
+      ],
+      "population": 13
+    }
+  },
+  "publishedBylines": [
+    {
+      "id": 11624125,
+      "name": "Jeremy Ney",
+      "handle": "jeremybney",
+      "photo_url": "https://substackcdn.com/image/fetch/$s_!LMzS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5fd31dcd-eff9-4585-b5a0-fc00ebf53e47_332x332.png",
+      "bio": "Author of The Opportunity Map, Columbia prof, former Fed. You've seen these maps.",
+      "profile_set_up_at": "2021-06-29T14:33:27.162Z",
+      "reader_installed_at": "2022-03-29T00:47:52.882Z",
+      "publicationUsers": [
+        {
+          "id": 236337,
+          "user_id": 11624125,
+          "publication_id": 267573,
+          "role": "admin",
+          "public": true,
+          "is_primary": true,
+          "publication": {
+            "id": 267573,
+            "name": "American Inequality",
+            "subdomain": "americaninequality",
+            "custom_domain": null,
+            "custom_domain_optional": false,
+            "hero_text": "Mapping the country's greatest economic challenges",
+            "logo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca313513-016e-48f0-9e6f-ef172c82864f_1252x1252.png",
+            "author_id": 11624125,
+            "primary_user_id": 11624125,
+            "theme_var_background_pop": "#2096FF",
+            "created_at": "2021-01-21T21:08:07.518Z",
+            "email_from_name": "Jeremy Ney",
+            "copyright": "Jeremy Ney",
+            "founding_plan_name": "Premium Access",
+            "community_enabled": true,
+            "invite_only": false,
+            "payments_state": "enabled",
+            "language": null,
+            "explicit": false,
+            "homepage_type": "newspaper",
+            "is_personal_mode": false,
+            "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/d08f70b8-7140-4c87-9c25-f0ccf066820b_1642x486.png"
+          }
+        }
+      ],
+      "is_guest": false,
+      "bestseller_tier": 100,
+      "status": {
+        "bestsellerTier": 100,
+        "subscriberTier": null,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "bestseller",
+          "tier": 100
+        },
+        "subscriber": null
+      }
+    }
+  ],
+  "reaction": null,
+  "reaction_count": 12,
+  "comment_count": 6,
+  "child_comment_count": 3,
+  "audio_items": [
+    {
+      "post_id": 226381076,
+      "voice_id": "en-US-OnyxTurboMultilingualNeural",
+      "audio_url": "https://substack-video.s3.amazonaws.com/video_upload/post/226381076/tts/39a8713b-2a8e-434e-b5f9-e01bd86ec02b/en-US-OnyxTurboMultilingualNeural.mp3",
+      "type": "tts",
+      "status": "completed"
+    }
+  ],
+  "tts_on_demand": false,
+  "vg_wort_pixel_url": null,
+  "is_geoblocked": false,
+  "sponsorshipEditionBanner": null,
+  "is_editor_preview": false,
+  "hasCashtag": false,
+  "unlockedWithIP": false,
+  "unlockedWithCampaign": false,
+  "themeVariables": {
+    "color_theme_bg_pop": "#fc5528",
+    "background_pop": "#fc5528",
+    "color_theme_bg_web": null,
+    "cover_bg_color": "#FFFFFF",
+    "cover_bg_color_secondary": "#f0f0f0",
+    "background_pop_darken": "#fc410f",
+    "print_on_pop": "#ffffff",
+    "color_theme_bg_pop_darken": "#fc410f",
+    "color_theme_print_on_pop": "#ffffff",
+    "color_theme_bg_pop_20": "rgba(252, 85, 40, 0.2)",
+    "color_theme_bg_pop_30": "rgba(252, 85, 40, 0.3)",
+    "print_pop": "#fc5528",
+    "color_theme_accent": "#fc5528",
+    "cover_print_primary": "#363737",
+    "cover_print_secondary": "#757575",
+    "cover_print_tertiary": "#b6b6b6",
+    "cover_border_color": "#fc5528",
+    "font_family_headings_preset": "'SF Pro Display', -apple-system, system-ui, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "font_weight_headings_preset": 700,
+    "font_family_body_preset": "Spectral,sans-serif",
+    "font_weight_body_preset": 400,
+    "font_preset_heading": "sans",
+    "font_preset_body": "classic_serif",
+    "home_hero": "feature-media",
+    "home_posts": "custom",
+    "home_show_top_posts": true,
+    "web_bg_color": "#ffffff",
+    "background_contrast_1": "#f0f0f0",
+    "background_contrast_2": "#dddddd",
+    "background_contrast_3": "#b7b7b7",
+    "background_contrast_4": "#929292",
+    "background_contrast_5": "#515151",
+    "color_theme_bg_contrast_1": "#f0f0f0",
+    "color_theme_bg_contrast_2": "#dddddd",
+    "color_theme_bg_contrast_3": "#b7b7b7",
+    "color_theme_bg_contrast_4": "#929292",
+    "color_theme_bg_contrast_5": "#515151",
+    "color_theme_bg_elevated": "#ffffff",
+    "color_theme_bg_elevated_secondary": "#f0f0f0",
+    "color_theme_bg_elevated_tertiary": "#dddddd",
+    "color_theme_detail": "#e6e6e6",
+    "background_contrast_pop": "rgba(252, 85, 40, 0.4)",
+    "color_theme_bg_contrast_pop": "rgba(252, 85, 40, 0.4)",
+    "theme_bg_is_dark": "0",
+    "print_on_web_bg_color": "#363737",
+    "print_secondary_on_web_bg_color": "#868787",
+    "footer_bg_color": "#ffffff",
+    "footer_bg_color_h": "0",
+    "footer_bg_color_s": "0%",
+    "footer_bg_color_l": "100%",
+    "print_on_footer_bg_color": "#363737",
+    "print_secondary_on_footer_bg_color": "#868787",
+    "footer_bg_contrast_1": "#f0f0f0",
+    "footer_bg_contrast_2": "#dddddd",
+    "footer_bg_contrast_3": "#b7b7b7",
+    "footer_bg_contrast_4": "#929292",
+    "footer_bg_elevated": "#ffffff",
+    "footer_bg_elevated_secondary": "#f0f0f0",
+    "footer_bg_elevated_tertiary": "#dddddd",
+    "footer_detail_color": "#e6e6e6",
+    "subscribe_bg_color": "#fafafa",
+    "subscribe_bg_color_h": "0",
+    "subscribe_bg_color_s": "0%",
+    "subscribe_bg_color_l": "98.0392156862745%",
+    "print_on_subscribe_bg_color": "#363737",
+    "print_secondary_on_subscribe_bg_color": "#848585",
+    "subscribe_bg_contrast_1": "#ebebeb",
+    "subscribe_bg_contrast_2": "#d8d8d8",
+    "subscribe_bg_contrast_3": "#b3b3b3",
+    "subscribe_bg_contrast_4": "#909090",
+    "subscribe_bg_elevated": "#fafafa",
+    "subscribe_bg_elevated_secondary": "#ebebeb",
+    "subscribe_bg_elevated_tertiary": "#d8d8d8",
+    "subscribe_detail_color": "#e1e1e1",
+    "background_pop_rgb": "252, 85, 40",
+    "color_theme_bg_pop_rgb": "252, 85, 40",
+    "color_theme_accent_rgb": "252, 85, 40"
+  },
+  "comments": [
+    {
+      "id": 401321767,
+      "body": "There should absolutely be increased direct transfers of cash to poorer families. It works!\n\nThe primary cause of poverty is the lack of money, something that most socioeconomists purposely ignore.\n\nBut regarding keeping parents around & alive as vital to children's prospects, it's well worth considering the long term damage from the social violence caused by family separations due to the current malignant anti-immigrant mania in the US.\n\nWe need to recognize that socioeconomic policies in the US are purposeful socioeconomic violence in service to the concentration of wealth.",
+      "body_json": {
+        "type": "doc",
+        "attrs": {
+          "schemaVersion": "v1",
+          "title": null
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "There should absolutely be increased direct transfers of cash to poorer families. It works!"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The primary cause of poverty is the lack of money, something that most socioeconomists purposely ignore."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "But regarding keeping parents around & alive as vital to children's prospects, it's well worth considering the long term damage from the social violence caused by family separations due to the current malignant anti-immigrant mania in the US."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "We need to recognize that socioeconomic policies in the US are purposeful socioeconomic violence in service to the concentration of wealth."
+              }
+            ]
+          }
+        ]
+      },
+      "publication_id": 267573,
+      "post_id": 226381076,
+      "user_id": 25779060,
+      "ancestor_path": "",
+      "type": "comment",
+      "deleted": false,
+      "date": "2026-12-01T14:25:17.486Z",
+      "edited_at": null,
+      "status": "published",
+      "pinned_by_user_id": null,
+      "restacks": 0,
+      "name": "agua viejo",
+      "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/0efd8529-6742-4363-8af4-0da191595fc3_144x144.png",
+      "handle": "aguaviejo",
+      "reactor_names": [
+        "Jeremy Ney"
+      ],
+      "reaction": null,
+      "reactions": {
+        "\u2764": 2
+      },
+      "reaction_count": 2,
+      "children": [],
+      "bans": [],
+      "suppressed": false,
+      "user_banned": false,
+      "user_banned_for_comment": false,
+      "user_slug": "aguaviejo",
+      "metadata": {
+        "is_author": false,
+        "membership_state": "free_signup",
+        "eligibleForGift": true
+      },
+      "user_bestseller_tier": null,
+      "can_dm": true,
+      "userStatus": {
+        "bestsellerTier": null,
+        "subscriberTier": 1,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "subscriber",
+          "tier": 1,
+          "accent_colors": null
+        },
+        "subscriber": null
+      },
+      "score": 7,
+      "children_count": 1,
+      "reported_by_user": false,
+      "restacked": false,
+      "childrenSummary": "1 reply by Jeremy Ney"
+    },
+    {
+      "id": 401297447,
+      "body": "Donated too!!1",
+      "body_json": {
+        "type": "doc",
+        "attrs": {
+          "schemaVersion": "v1",
+          "title": null
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Donated too!!1"
+              }
+            ]
+          }
+        ]
+      },
+      "publication_id": 267573,
+      "post_id": 226381076,
+      "user_id": 108046578,
+      "ancestor_path": "",
+      "type": "comment",
+      "deleted": false,
+      "date": "2026-12-01T13:54:29.563Z",
+      "edited_at": null,
+      "status": "published",
+      "pinned_by_user_id": null,
+      "restacks": 0,
+      "name": "Edward Quince",
+      "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/858cdb87-5593-4d90-8738-9b153364f502_1524x1524.jpeg",
+      "handle": "edwardquince",
+      "reactor_names": [
+        "Jeremy Ney"
+      ],
+      "reaction": null,
+      "reactions": {
+        "\u2764": 1
+      },
+      "reaction_count": 1,
+      "children": [],
+      "bans": [],
+      "suppressed": false,
+      "user_banned": false,
+      "user_banned_for_comment": false,
+      "user_slug": "edwardquince",
+      "metadata": {
+        "is_author": false,
+        "membership_state": "subscribed",
+        "eligibleForGift": false
+      },
+      "user_bestseller_tier": null,
+      "can_dm": true,
+      "userStatus": {
+        "bestsellerTier": null,
+        "subscriberTier": 1,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "subscriber",
+          "tier": 1,
+          "accent_colors": {
+            "fg": {
+              "light": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              },
+              "dark": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            },
+            "bg": {
+              "light": {
+                "r": 252,
+                "g": 85,
+                "b": 40,
+                "a": 1
+              },
+              "dark": {
+                "r": 252,
+                "g": 85,
+                "b": 40,
+                "a": 1
+              }
+            }
+          }
+        },
+        "subscriber": null
+      },
+      "score": 6,
+      "children_count": 1,
+      "reported_by_user": false,
+      "restacked": false,
+      "childrenSummary": "1 reply by Jeremy Ney"
+    }
+  ],
+  "oneOffUnlockOffer": {
+    "eligible": false
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "title": "What New Parents Need Most — TikTok",
+  "wpm": 175,
+  "hold": 0.25,
+  "max_seconds": 110,
+  "article": {
+    "section": "The Dividing Line"
+  },
+  "hook": {
+    "types": [
+      "insider",
+      "sledgehammer"
+    ],
+    "line": "One city gave moms $500 a month. Newborn deaths fell by half."
+  },
+  "notes": [
+    "HOOK OPTIONS. (1, used) Insider + sledgehammer: \"One city gave moms $500 a month. Newborn deaths fell by half.\" (2) Expert + lab rat: \"I've studied poverty programs for years, and this is one of the strongest I've ever seen.\" (3) Mirror: \"Ever wonder what new parents actually need most? In Flint, the answer saved babies' lives.\"",
+    "The loop the hook opens: which city, and how could cash save newborns? Flint and Rx Kids answer it in scenes 3-7; the evidence from Kenya and the timing chart show it isn't a fluke; the close turns to Rwanda.",
+    "All figures are from the article (Dec 1, 2026) and the studies it cites (JAMA Pediatrics, Rx Kids, Walker et al. 2025 / GiveDirectly). Solo post, so the narration uses 'I'.",
+    "VOICE: ElevenLabs, generated only after the author approves the script. Render drafts with the default --voice keep."
+  ],
+  "post": {
+    "headline": "Cash for new moms cut newborn deaths in half",
+    "caption": "Flint, Michigan gave new mothers $1,500 during pregnancy and $500 a month after birth, no strings attached. A year later, newborn deaths had fallen by half. A study in Kenya found the same thing, and now the program is coming to young parents in Rwanda.",
+    "cta": "Full story, and how to give, at the link in bio.",
+    "hashtags": [
+      "inequality",
+      "poverty",
+      "cashtransfer",
+      "maternalhealth",
+      "flint",
+      "givedirectly"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "photo",
+      "media": "newborn.mp4",
+      "dim": 0.35,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "headline": {
+        "text": "Newborn deaths fell {by half.}"
+      },
+      "chip": "Health · American Inequality",
+      "source": "JAMA Pediatrics",
+      "say": [
+        "One city gave moms $500 a month. Newborn deaths fell by half."
+      ]
+    },
+    {
+      "type": "photo",
+      "media": "flint.jpg",
+      "dim": 0.5,
+      "zoom": [
+        1.0,
+        1.15
+      ],
+      "overlays": [
+        {
+          "kind": "surge",
+          "from": 0,
+          "to": 50,
+          "suffix": "%",
+          "y": 0.33,
+          "at": 1.6,
+          "count": 1.0,
+          "label_from": "fewer newborn deaths",
+          "label_to": "fewer newborn deaths",
+          "slam": "IN ONE YEAR",
+          "slam_dy": 0.13
+        }
+      ],
+      "punch": [
+        2.95
+      ],
+      "source": "JAMA Pediatrics",
+      "say": [
+        "That city is Flint, Michigan, and one year after the program launched, newborn deaths fell by 50%."
+      ]
+    },
+    {
+      "type": "article_card",
+      "say": [
+        "I've seen a lot of anti-poverty programs, and this is one of the strongest I've ever come across."
+      ]
+    },
+    {
+      "type": "photo",
+      "media": "pregnant.mp4",
+      "dim": 0.45,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "value": 1500,
+          "prefix": "$",
+          "label": "during pregnancy",
+          "y": 0.24,
+          "at": 1.6
+        },
+        {
+          "kind": "stat",
+          "value": 500,
+          "prefix": "$",
+          "suffix": "/mo",
+          "label": "for the baby's first months",
+          "y": 0.42,
+          "at": 3.4,
+          "size": 130
+        }
+      ],
+      "source": "Rx Kids",
+      "say": [
+        "It's called Rx Kids. Mothers get $1,500 during pregnancy and $500 a month after birth, with no strings attached."
+      ]
+    },
+    {
+      "type": "figure",
+      "media": "article_03.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "y": 0.43,
+      "source": "JAMA Pediatrics · Rx Kids",
+      "say": [
+        "Before it launched, Flint's newborn death rate was more than twice the rest of Michigan's. Within a year the gap had nearly closed."
+      ]
+    },
+    {
+      "type": "hbars",
+      "title": "After Rx Kids in Flint",
+      "bars": [
+        {
+          "label": "Evictions",
+          "value": 91,
+          "prefix": "-",
+          "suffix": "%",
+          "color": "yellow",
+          "at": 1.8
+        },
+        {
+          "label": "NICU admissions",
+          "value": 29,
+          "prefix": "-",
+          "suffix": "%",
+          "color": "white",
+          "at": 2.4
+        },
+        {
+          "label": "Low birth weight",
+          "value": 27,
+          "prefix": "-",
+          "suffix": "%",
+          "color": "white",
+          "at": 3.0
+        },
+        {
+          "label": "Preterm births",
+          "value": 18,
+          "prefix": "-",
+          "suffix": "%",
+          "color": "white",
+          "at": 3.6
+        }
+      ],
+      "max": 100,
+      "source": "Rx Kids",
+      "say": [
+        "The benefits spread, as preterm births, low birth weight and NICU stays all fell, and evictions dropped 91%."
+      ]
+    },
+    {
+      "type": "figure",
+      "media": "article_05.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "y": 0.43,
+      "source": "Rx Kids",
+      "say": [
+        "Most parents spent the money on baby supplies, food, utilities and rent."
+      ]
+    },
+    {
+      "type": "figure",
+      "media": "article_04.png",
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "y": 0.43,
+      "source": "Walker et al. (2025) · GiveDirectly",
+      "say": [
+        "It isn't a fluke. In Kenya, a one-time $1,000 cash transfer cut infant deaths by 48% and raised hospital births by 45%."
+      ]
+    },
+    {
+      "type": "figure",
+      "media": "article_01.png",
+      "crop": [
+        0,
+        0.08,
+        1,
+        0.92
+      ],
+      "y": 0.43,
+      "zoom_to": [
+        0.25,
+        0.1,
+        0.75,
+        0.9
+      ],
+      "zoom_at": 2.0,
+      "zoom_dur": 2.0,
+      "source": "Walker et al. (2025) · GiveDirectly",
+      "say": [
+        "Timing matters most. The benefits almost disappeared when the money came more than three months after birth."
+      ]
+    },
+    {
+      "type": "photo",
+      "media": "father.mp4",
+      "dim": 0.45,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "value": 9000,
+          "label": "babies supported across Michigan",
+          "y": 0.3,
+          "at": 2.0
+        }
+      ],
+      "source": "Rx Kids",
+      "say": [
+        "Since 2024, Rx Kids has sent more than $43 million to families and supported about 9,000 babies across Michigan."
+      ]
+    },
+    {
+      "type": "news",
+      "kicker": "In the news",
+      "items": [
+        {
+          "media": "news_sci.png",
+          "outlet": "Science News",
+          "date": "Nov 2, 2026",
+          "crop": [
+            0,
+            0.22,
+            1,
+            0.78
+          ],
+          "highlight": [
+            0.04,
+            0.2,
+            0.96,
+            0.7
+          ],
+          "at": 0.1
+        }
+      ],
+      "backdrop": {
+        "media": "nicu.mp4",
+        "dim": 0.55,
+        "blur": 5
+      },
+      "say": [
+        "The evidence keeps growing that cash at the right moment helps mothers get care and gives babies a healthier start."
+      ]
+    },
+    {
+      "type": "statement",
+      "kicker": "What comes next",
+      "text": "Cash is {medicine.}",
+      "backdrop": {
+        "media": "rwanda.jpg",
+        "dim": 0.5,
+        "blur": 3,
+        "zoom": [
+          1.0,
+          1.1
+        ]
+      },
+      "say": [
+        "That's why I'm partnering with GiveDirectly to bring direct cash to young parents in Rwanda."
+      ]
+    },
+    {
+      "type": "outro",
+      "cta": "Full story + how to give at the link in bio",
+      "say": [
+        "You can read the full story on American Inequality."
+      ]
+    }
+  ],
+  "music": {
+    "off": true,
+    "pending": "incompetech.com unreachable from the session; assign before the voiced render"
+  }
+}
