@@ -9,9 +9,9 @@
   "hook": {
     "types": [
       "insider",
-      "sledgehammer"
+      "mirror"
     ],
-    "line": "One city gave moms $500 a month. Newborn deaths fell by half."
+    "line": "I just learned about the most effective way to keep new babies alive and it offers a powerful lesson for new parents."
   },
   "notes": [
     "HOOK OPTIONS. (1, used) Insider + sledgehammer: \"One city gave moms $500 a month. Newborn deaths fell by half.\" (2) Expert + lab rat: \"I've studied poverty programs for years, and this is one of the strongest I've ever seen.\" (3) Mirror: \"Ever wonder what new parents actually need most? In Flint, the answer saved babies' lives.\"",
@@ -42,12 +42,35 @@
         1.1
       ],
       "headline": {
-        "text": "Newborn deaths fell {by half.}"
+        "text": "The best way to keep {newborns alive.}"
       },
       "chip": "Health · American Inequality",
       "source": "JAMA Pediatrics",
       "say": [
-        "One city gave moms $500 a month. Newborn deaths fell by half."
+        "I just learned about the most effective way to keep new babies alive"
+      ]
+    },
+    {
+      "type": "photo",
+      "media": "nicu.mp4",
+      "dim": 0.45,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "overlays": [
+        {
+          "kind": "stamp",
+          "text": "A LESSON FOR NEW PARENTS",
+          "y": 0.3,
+          "at": 0.6,
+          "angle": -3,
+          "size": 48
+        }
+      ],
+      "source": "What New Parents Need Most · American Inequality",
+      "say": [
+        "and it offers a powerful lesson for new parents."
       ]
     },
     {
@@ -61,30 +84,30 @@
       "overlays": [
         {
           "kind": "surge",
-          "from": 0,
-          "to": 50,
-          "suffix": "%",
+          "from": 4.0,
+          "to": 10.2,
+          "decimals": 1,
           "y": 0.33,
-          "at": 1.6,
-          "count": 1.0,
-          "label_from": "fewer newborn deaths",
-          "label_to": "fewer newborn deaths",
-          "slam": "IN ONE YEAR",
+          "at": 2.2,
+          "count": 1.2,
+          "label_from": "newborn deaths per 1,000 births",
+          "label_to": "newborn deaths per 1,000 births",
+          "slam": "2X MICHIGAN",
           "slam_dy": 0.13
         }
       ],
       "punch": [
-        2.95
+        3.75
       ],
-      "source": "JAMA Pediatrics",
+      "source": "JAMA Pediatrics (2021-2024)",
       "say": [
-        "That city is Flint, Michigan, and one year after the program launched, newborn deaths fell by 50%."
+        "A decade after Flint, Michigan was hit with a water crisis, babies were still dying at astronomically high rates."
       ]
     },
     {
       "type": "article_card",
       "say": [
-        "I've seen a lot of anti-poverty programs, and this is one of the strongest I've ever come across."
+        "As a former economic policymaker at the Fed, I've seen a lot of anti-poverty programs, and the one Flint introduced is one of the strongest I've ever seen."
       ]
     },
     {
@@ -132,7 +155,7 @@
       "y": 0.43,
       "source": "JAMA Pediatrics · Rx Kids",
       "say": [
-        "Before it launched, Flint's newborn death rate was more than twice the rest of Michigan's. Within a year the gap had nearly closed."
+        "Before it launched, Flint's newborn death rate was more than twice the rest of Michigan's. Within a year the gap had disappeared."
       ]
     },
     {
@@ -175,7 +198,7 @@
       "max": 100,
       "source": "Rx Kids",
       "say": [
-        "The benefits spread, as preterm births, low birth weight and NICU stays all fell, and evictions dropped 91%."
+        "The benefits spread across the region. Preterm births, low birth weight and NICU stays all fell. For parents, evictions dropped 91%."
       ]
     },
     {
@@ -190,7 +213,7 @@
       "y": 0.43,
       "source": "Rx Kids",
       "say": [
-        "Most parents spent the money on baby supplies, food, utilities and rent."
+        "Direct cash is a life saver. The data shows that most parents spent the money on baby supplies, food, utilities and rent."
       ]
     },
     {
@@ -205,7 +228,7 @@
       "y": 0.43,
       "source": "Walker et al. (2025) · GiveDirectly",
       "say": [
-        "It isn't a fluke. In Kenya, a one-time $1,000 cash transfer cut infant deaths by 48% and raised hospital births by 45%."
+        "But Flint isn't alone in its benefits. In Kenya, a one-time $1,000 cash transfer cut infant deaths by 48% and raised hospital births by 45%."
       ]
     },
     {
@@ -277,12 +300,16 @@
         }
       ],
       "backdrop": {
-        "media": "nicu.mp4",
+        "media": "flint.jpg",
         "dim": 0.55,
-        "blur": 5
+        "blur": 5,
+        "zoom": [
+          1.0,
+          1.08
+        ]
       },
       "say": [
-        "The evidence keeps growing that cash at the right moment helps mothers get care and gives babies a healthier start."
+        "The evidence keeps growing that cash at the right moment helps mothers thrive and is one of the most powerful lifelines for economic mobility."
       ]
     },
     {
@@ -299,7 +326,7 @@
         ]
       },
       "say": [
-        "That's why I'm partnering with GiveDirectly to bring direct cash to young parents in Rwanda."
+        "That's why I'm partnering with GiveDirectly to bring this same program of direct cash to young parents in Rwanda."
       ]
     },
     {
@@ -310,8 +337,137 @@
       ]
     }
   ],
+  "tts": {
+    "pronounce": {
+      "NICU": "nick-you"
+    }
+  },
+  "voiceover": {
+    "source": "elevenlabs",
+    "voice_id": "LN9NrroIIZhpFF0xZmVx",
+    "model_id": "eleven_multilingual_v2",
+    "file": "voiceover_tts.wav",
+    "clean": "voiceover_tts.wav",
+    "mix": "voiceover_tts.wav",
+    "duration": 88.41,
+    "cues": [
+      {
+        "scene": 0,
+        "line": 0,
+        "text": "I just learned about the most effective way to keep new babies alive",
+        "start": 0.15,
+        "end": 3.029,
+        "matched": 1.0
+      },
+      {
+        "scene": 1,
+        "line": 0,
+        "text": "and it offers a powerful lesson for new parents.",
+        "start": 3.449,
+        "end": 6.05,
+        "matched": 1.0
+      },
+      {
+        "scene": 2,
+        "line": 0,
+        "text": "A decade after Flint, Michigan was hit with a water crisis, babies were still dying at astronomically high rates.",
+        "start": 6.47,
+        "end": 12.275,
+        "matched": 1.0
+      },
+      {
+        "scene": 3,
+        "line": 0,
+        "text": "As a former economic policymaker at the Fed, I've seen a lot of anti-poverty programs, and the one Flint introduced is one of the strongest I've ever seen.",
+        "start": 12.695,
+        "end": 20.45,
+        "matched": 1.0
+      },
+      {
+        "scene": 4,
+        "line": 0,
+        "text": "It's called Rx Kids. Mothers get $1,500 during pregnancy and $500 a month after birth, with no strings attached.",
+        "start": 20.87,
+        "end": 28.068,
+        "matched": 1.0
+      },
+      {
+        "scene": 5,
+        "line": 0,
+        "text": "Before it launched, Flint's newborn death rate was more than twice the rest of Michigan's. Within a year the gap had disappeared.",
+        "start": 28.489,
+        "end": 34.898,
+        "matched": 1.0
+      },
+      {
+        "scene": 6,
+        "line": 0,
+        "text": "The benefits spread across the region. Preterm births, low birth weight and NICU stays all fell. For parents, evictions dropped 91%.",
+        "start": 35.317,
+        "end": 42.655,
+        "matched": 1.0
+      },
+      {
+        "scene": 7,
+        "line": 0,
+        "text": "Direct cash is a life saver. The data shows that most parents spent the money on baby supplies, food, utilities and rent.",
+        "start": 43.075,
+        "end": 49.205,
+        "matched": 1.0
+      },
+      {
+        "scene": 8,
+        "line": 0,
+        "text": "But Flint isn't alone in its benefits. In Kenya, a one-time $1,000 cash transfer cut infant deaths by 48% and raised hospital births by 45%.",
+        "start": 49.625,
+        "end": 58.634,
+        "matched": 1.0
+      },
+      {
+        "scene": 9,
+        "line": 0,
+        "text": "Timing matters most. The benefits almost disappeared when the money came more than three months after birth.",
+        "start": 59.054,
+        "end": 64.116,
+        "matched": 1.0
+      },
+      {
+        "scene": 10,
+        "line": 0,
+        "text": "Since 2024, Rx Kids has sent more than $43 million to families and supported about 9,000 babies across Michigan.",
+        "start": 64.536,
+        "end": 71.92,
+        "matched": 1.0
+      },
+      {
+        "scene": 11,
+        "line": 0,
+        "text": "The evidence keeps growing that cash at the right moment helps mothers thrive and is one of the most powerful lifelines for economic mobility.",
+        "start": 72.34,
+        "end": 78.749,
+        "matched": 1.0
+      },
+      {
+        "scene": 12,
+        "line": 0,
+        "text": "That's why I'm partnering with GiveDirectly to bring this same program of direct cash to young parents in Rwanda.",
+        "start": 79.169,
+        "end": 84.881,
+        "matched": 1.0
+      },
+      {
+        "scene": 13,
+        "line": 0,
+        "text": "You can read the full story on American Inequality.",
+        "start": 85.301,
+        "end": 87.995,
+        "matched": 1.0
+      }
+    ],
+    "lines_generated": 14
+  },
   "music": {
     "off": true,
-    "pending": "incompetech.com unreachable from the session; assign before the voiced render"
+    "pending": "incompetech.com unreachable; add a track with `music <slug>` then re-render (no ElevenLabs cost)"
   }
 }
