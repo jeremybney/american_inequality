@@ -1,0 +1,227 @@
+[
+ {
+  "author": "Steve Rattner",
+  "author_id": 1658881,
+  "note_id": 401627708,
+  "date": "2026-12-01T20:13:20.008Z",
+  "age_h": 23.1,
+  "score": 308,
+  "per_hour": 13.3,
+  "likes": 103,
+  "restacks": 65,
+  "body": "Since Trump took office, spending on data center construction has risen 132%.\n\nSpending on all other private construction is down 7%.",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/593ff54b-b667-430c-b483-dfa869618f39_2400x1600.png"
+  ],
+  "url": "https://substack.com/@steverattner/note/c-401627708"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 402312806,
+  "date": "2026-12-02T16:02:31.093Z",
+  "age_h": 3.3,
+  "score": 34,
+  "per_hour": 10.4,
+  "likes": 17,
+  "restacks": 5,
+  "body": "How much computation, data, and parameters go into today\u2019s AI models?\n\nThe research nonprofit Epoch AI keeps a database of AI models going back to 1950. Of those, 1,102 count as \u201cnotable\u201d, for example because they set a new state of the art or were widely used.\n\nFor each one, Epoch AI tries to find or estimate the computation used to train it, meaning the total number of calculations that computers made during its training. It also looks for its number of parameters, also called weights (the values a model keeps adjusting while it learns). And it looks for the amount of training data it learned from, like text or images.\n\nIn this chart, each dot\u2019s color is the company behind the model. Since 2010, the computation used to train notable models has grown roughly 4.3-fold a year. OpenAI\u2019s GPT-6 Astra, released in September 2026, holds the highest estimate at about 940 septillion calculations, and the seven models at the top all come from OpenAI, xAI, Meta, or Google. About half of Epoch\u2019s notable models have no figure \u2014 many of those missing are the newest leading models.\n\nWe developed a new page that presents all this data in a single place, with options to visualize it from different angles. On the page, readers can switch between the three measures and color the dots by country, developer, domain, researcher affiliation, and whether the model\u2019s weights are open, usable only through an online service, or not released.\n\n(This work was led by Edouard Mathieu.)\n\nExplore the new interactive visualization: https://ourworldindata.org/grapher/notable-ai-models?metric=compute&color=developer",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/2187d718-8d1e-488b-a462-1bb65d878134_1350x1350.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-402312806"
+ },
+ {
+  "author": "Steve Rattner",
+  "author_id": 1658881,
+  "note_id": 401392220,
+  "date": "2026-12-01T15:47:30.045Z",
+  "age_h": 27.5,
+  "score": 279,
+  "per_hour": 10.1,
+  "likes": 97,
+  "restacks": 54,
+  "body": "The Trump family has made more than $1.6 billion from its World Liberty crypto venture. \n\nOutside investors' losses have just reached $1.8 billion.",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/1323a83a-0f53-4a0b-a0cb-f1c627eef0aa_2400x1600.png"
+  ],
+  "url": "https://substack.com/@steverattner/note/c-401392220"
+ },
+ {
+  "author": "Steve Rattner",
+  "author_id": 1658881,
+  "note_id": 402483871,
+  "date": "2026-12-02T19:12:47.367Z",
+  "age_h": 1,
+  "score": 8,
+  "per_hour": 8.0,
+  "likes": 8,
+  "restacks": 0,
+  "body": "Warren Buffett was one of the most skilled investors of our time. \n\nHis formula: bet on America, buy great companies and let them compound for decades.",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/3aed1cd4-ca80-4bb6-a4ef-e9e9153ef420_2400x1600.png"
+  ],
+  "url": "https://substack.com/@steverattner/note/c-402483871"
+ },
+ {
+  "author": "Steve Rattner",
+  "author_id": 1658881,
+  "note_id": 401536448,
+  "date": "2026-12-01T18:24:49.736Z",
+  "age_h": 24.9,
+  "score": 169,
+  "per_hour": 6.8,
+  "likes": 59,
+  "restacks": 34,
+  "body": "For millions of Americans, 35 cents of every retirement dollar in an S&P 500 index fund is riding on 8 companies.",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/f2880515-3485-47a2-a688-0c415cc0ccaf_2400x1600.png"
+  ],
+  "url": "https://substack.com/@steverattner/note/c-401536448"
+ },
+ {
+  "author": "Steve Rattner",
+  "author_id": 1658881,
+  "note_id": 400853952,
+  "date": "2026-11-30T22:48:07.246Z",
+  "age_h": 44.5,
+  "score": 158,
+  "per_hour": 3.5,
+  "likes": 63,
+  "restacks": 25,
+  "body": "Americans are spending money faster than they're making it.",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/20493dc7-cd56-466e-a4b2-c0b45ae3dd08_1344x896.png"
+  ],
+  "url": "https://substack.com/@steverattner/note/c-400853952"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 400537692,
+  "date": "2026-11-30T16:02:49.549Z",
+  "age_h": 51.3,
+  "score": 125,
+  "per_hour": 2.4,
+  "likes": 76,
+  "restacks": 13,
+  "body": "\ud83d\udcdd New article on Our World in Data: Egg production kills more animals than beef, pork, and lamb combined.\n\nCount all the cows, pigs, sheep, and all other land animals except chickens, and you get a global total of around 9 billion. That\u2019s billions fewer animals than those killed for eggs, estimated at around 14 billion in 2024.\n\nAround half of those chickens are the egg-laying hens, killed once their egg production drops, usually before they\u2019re 2 years old. The other half are male chickens, most of them killed within hours after hatching. The male chicks can\u2019t lay eggs, and they grow too slowly to compete with chickens bred for meat, so hatcheries kill them on their first day of life. This practice, called chick culling, is standard worldwide, including for certified organic eggs.\n\nSurveys consistently show that most people who eat eggs have never heard of chick culling. And once they learn about it, most find it unacceptable.\n\nThere is an alternative to chick culling: identify male embryos while they are still inside the egg, with the aim of destroying those eggs before the embryos can feel pain. This is known as in-ovo sexing. Eggs from hens that went through in-ovo sexing cost consumers in Europe less than 1 euro cent more each. In 2026, about 40% of commercial laying hens in the European Union went through in-ovo sexing. In-ovo sexing has already prevented the culling of close to 300 million chicks, and in the coming years, it has the potential to avoid billions of deaths.\n\nRead the article by Pablo Rosado: https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/57f2761f-0ad3-43b5-a38f-ac50af2a431c_1350x1013.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-400537692"
+ },
+ {
+  "author": "Derek Thompson",
+  "author_id": 157561,
+  "note_id": 400684127,
+  "date": "2026-11-30T18:55:59.512Z",
+  "age_h": 48.4,
+  "score": 105,
+  "per_hour": 2.2,
+  "likes": 81,
+  "restacks": 2,
+  "body": "At great risk of grievous emotional injury to myself, I explained why The Corrections is my favorite 21st century novel in today\u2019s newsletter. ",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/4171155a-7f0b-4894-bed9-17d5a90407df_1206x1867.jpeg",
+   "https://substack-post-media.s3.amazonaws.com/public/images/730c3906-f4aa-41c6-a071-b2359823952e_1206x1798.jpeg"
+  ],
+  "url": "https://substack.com/@derekthompson/note/c-400684127"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 399721489,
+  "date": "2026-11-29T16:00:32.529Z",
+  "age_h": 75.3,
+  "score": 161,
+  "per_hour": 2.1,
+  "likes": 111,
+  "restacks": 14,
+  "body": "The Gini coefficient, or Gini index, is the most commonly used measure of inequality. It was developed by Italian statistician Corrado Gini (1884\u20131965) and is named after him. It is typically used as a measure of income inequality, but it can be used to measure the inequality of any distribution \u2014 such as the distribution of wealth or even life expectancy.\n\nThe Gini coefficient measures inequality on a scale from 0 to 1, where higher values indicate higher inequality. A value of 0 indicates perfect equality: everyone has the same income. A value of 1 indicates perfect inequality, where one person receives all the income, and everyone else receives nothing.\n\nThere are two main ways of calculating the Gini coefficient. Both arrive at the same value, but they provide us with two different angles for understanding what it measures. The first can be illustrated by imagining two people bumping into each other in the street at random and comparing their incomes. The Gini coefficient expresses the gap we would expect between their incomes, relative to the mean income in the population.\n\nThe second uses the \u201cLorenz curve\u201d, which plots the share of income received by each fifth of a population cumulatively. In a population where income is shared perfectly equally, the Lorenz curve would be a straight diagonal line: 10% of the population would earn 10% of the total income, 20% would earn 20% of the total income, and so on. The Gini coefficient captures how far the Lorenz curve falls from this \u201cline of equality\u201d.\n\nRead our article: https://ourworldindata.org/what-is-the-gini-coefficient",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/5921c88a-ff0e-4de2-bd3a-54ac7fd9a693_1350x1056.jpeg"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-399721489"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 401093961,
+  "date": "2026-12-01T07:02:53.873Z",
+  "age_h": 36.3,
+  "score": 70,
+  "per_hour": 1.9,
+  "likes": 47,
+  "restacks": 7,
+  "body": "In the Netherlands, the average person\u2019s income over two weeks is more than the entire yearly income of the average person in Malawi. Global income inequality is staggering. But given this vast inequality, people living in rich countries \u2014 even on an average income \u2014 find themselves in an extraordinary position to do good.\n\nLess than 2% of the income of the richest 10% of people in the world equals the entire annual income of the poorest 10%. For the richest 10%, that\u2019s less than one-fiftieth of their income, or one week of income in a year.\n\nIn 1981, the major foreign aid donor countries promised at the UN that at least 0.15% of their national income would go to the world\u2019s least-developed countries. Most donor countries failed to honor this promise: in 2022, only three countries met the target \u2014 Luxembourg, Sweden, and Norway.\n\nPeople in rich countries can also make a difference through direct donations. When it comes to addressing global inequality, one charity that stands out is GiveDirectly. For every $10 donated, $8 goes directly to those in need through cash transfers to families in countries with particularly high poverty rates. A meta-analysis of randomized controlled trials showed that when people living in poverty receive cash, they use it to improve their lives.\n\nFor Giving Tuesday, GiveDirectly is running a campaign with a group of Substack writers to send cash to families living in extreme poverty in rural Rwanda. An anonymous donor is matching gifts at 1.5 times while funds last. You can find the campaign here: https://givedirectly.org/owid\n\nRead our article: https://ourworldindata.org/global-inequality-opportunity-to-give",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/e2be7797-4e10-4873-9a96-a0f49f10f30a_1350x1350.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-401093961"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 401405348,
+  "date": "2026-12-01T16:01:50.612Z",
+  "age_h": 27.3,
+  "score": 47,
+  "per_hour": 1.7,
+  "likes": 28,
+  "restacks": 5,
+  "body": "At what age do women have children?\n\nThe chart shows the share of all births in the United Kingdom since 1950, broken down by the mother's age. This is based on estimates from the latest UN World Population Prospects.\n\nYou can see that, over time, fewer children are born to women in their teens and twenties. This share has been falling since the 1970s.\n\nInstead, we see a rise in the share of births to women in their thirties; in 1950, it was just 32%, while today it\u2019s 56%.\n\n(written by Hannah Ritchie and Pablo Arriagada)\n\nExplore birth data across other countries: https://ourworldindata.org/grapher/births-by-age-of-mother?facet=metric",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/4463e9e3-bfa8-4892-a1a8-ed78f518e516_1350x1350.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-401405348"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 402318654,
+  "date": "2026-12-02T16:08:55.522Z",
+  "age_h": 3.2,
+  "score": 5,
+  "per_hour": 1.6,
+  "likes": 2,
+  "restacks": 1,
+  "body": "Our World in Data is hiring a Finance and Operations Manager to join its Operations team. You will lead the organization\u2019s finance function, from monthly management accounts and the annual audit to the financial modeling and budget updates that inform its strategy and its Board of Trustees. You will also line-manage the Operations and Administration Officer and help make sure the organization\u2019s policies, processes, and compliance keep pace as its work grows.\n\nIn this role, you\u2019ll take on complex responsibilities independently, use good judgment, and give Our World in Data\u2019s Executive Co-Directors and Trustees confidence that its finances and operations are in good hands. Successful candidates will be comfortable in a small, dynamic organization where roles evolve over time, and enjoy spotting issues before they become problems, suggesting improvements, and helping to shape how the organization works. Requirements include experience in UK charity finance and experience managing a finance function in a small or medium-sized organization.\n\nThe role is full-time, with flexible hours. The anticipated salary is \u00a370,000 to \u00a380,000. This position is based in Oxford, United Kingdom, and Our World in Data is happy to consider candidates who are based in the UK but living outside the Oxford area. Visa sponsorship may be considered depending on your circumstances.\n\nThe deadline to apply is Sunday, January 3, 2027 (23:59 London time).\n\nRead the full job description and apply here: https://ourworldindata.org/were-hiring-a-finance-and-operations-manager",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/c26b9a3b-65a5-4a3b-acc3-2df81da507c5_1350x708.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-402318654"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 400269253,
+  "date": "2026-11-30T08:25:57.545Z",
+  "age_h": 58.9,
+  "score": 53,
+  "per_hour": 0.9,
+  "likes": 36,
+  "restacks": 5,
+  "body": "We\u2019re hiring a Communications and Editorial Officer!\n\nOur World in Data publishes research and data on the world\u2019s largest problems, and millions of people read our work every month. Communicating this work to a variety of audiences is key to our mission. We want to make sure it reaches the people who need it, while keeping everything we publish accurate and useful.\n\nTo do this, we are hiring a Communications and Editorial Officer to join our Data and Research team. This is a junior role that mixes communications and editorial operations. You will spend about half your week looking after our social media and newsletter. The other half will go to the day-to-day work behind our publication: planning our publication calendar, proofreading, preparing thumbnails and tags, publishing approved work, and keeping our homepage and existing content current.\n\nThe role is full-time, with flexible hours. The salary is \u00a341,000 to \u00a356,000 per year for candidates living in the United Kingdom; we will discuss ranges with international candidates individually. Our offices are in Oxford, UK, but many people in our team work remotely, and we welcome applications from international candidates. We do need you online from 3pm to 5pm UK time on working days, so you should live somewhere between UTC\u22126 (Chicago, for example) and UTC+2 (Johannesburg).\n\nThe deadline to apply is Sunday, January 3, 2027 (23:59 London time).\n\nRead the full job description and apply here: https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/796c019c-ab8c-4ede-9452-5533713b39ec_1350x708.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-400269253"
+ },
+ {
+  "author": "Our World in Data",
+  "author_id": 499432171,
+  "note_id": 401259152,
+  "date": "2026-12-01T13:01:27.903Z",
+  "age_h": 30.3,
+  "score": 14,
+  "per_hour": 0.5,
+  "likes": 11,
+  "restacks": 1,
+  "body": "To bring about a better future, we need data and research to understand the big problems the world is facing and how to make progress against them. That\u2019s why we make all our work free and accessible for everyone.\n\nWe are a nonprofit. This means we rely on donations and grants to keep us going. Reader donations are essential to our work, providing us with the stability and independence we need, so we can focus on showing the data and evidence we think everyone needs to know.\n\nDonating is also one way to show us that you find our work helpful and valuable. Knowing this is a huge source of inspiration for our team.\n\nIf you want to help us do more, please consider donating today. It will make a real difference: https://ourworldindata.org/donate",
+  "images": [
+   "https://substack-post-media.s3.amazonaws.com/public/images/f714e935-be18-44b0-a3c8-b173bf8554d3_1200x630.png"
+  ],
+  "url": "https://substack.com/@ourworldindata/note/c-401259152"
+ }
+]
