@@ -91,13 +91,29 @@ Jeremy flagged these as "written to sound too much like AI":
   that extra $830/month", "tell your uncle about this 31% jump"). He does use "you" when it's conversational.
 - He cut a political opener ("Democrats just won... Here's where I'd start.") and kept the data.
 
+### Third round (Dec 6, 2026, highest priority)
+
+Jeremy deleted five posted notes because the argument didn't hold up: homeless students (school count vs. HUD
+count, two different definitions), Black vs. white kids' adult income percentiles, the DUMBO vs. Vinegar Hill tract
+reshare, real wages since 1973 (a cherry-picked endpoint) and DC vs. Mississippi median income. Rules:
+
+- **Never compare DC with a state.** DC is a single city. Compare states with states and counties with counties.
+- **Only make comparisons that hold up.** Same definitions on both sides (don't set per-person numbers against
+  per-household ones, or one agency's count against another's). No cherry-picked start dates. Adjust for inflation
+  or say plainly that a number isn't adjusted. Don't add a causal claim the data can't support.
+- **Aziz Sunderji reshares: at most one a month.** His charts have been the weakest reshares and Jeremy deleted one.
+  Rattner reshares are still the strongest.
+- **Prefer county maps over state maps.** Jeremy likes the detailed view. Use `acs.load_county(table, 2024)` (ACS 5-year,
+  every county) with `charts.county_map`, plus Zillow county files and the Opportunity Atlas. Name counties in the note
+  ("Loudoun County, Virginia") and compare them with other counties.
+
 ## What performs (Nov 16-25, score = likes + 3x restacks + 2x replies)
 
 - Scheduled notes had a median score of 40, against 21 for his other notes.
 - Winners were records on capital vs labor (profit share 137, top-1% wealth 100, labor share 82,
   corporate tax share 89), one-number housing stats (first-time buyer age 40, 91), electricity vs inflation (79)
   and Rattner reshares (72).
-- Weakest were state maps (median 30), small big-stat cards on safety-net topics (SNAP, uninsured kids, under 20),
+- Weakest were state maps (median 30; county maps are the preferred map now), small big-stat cards on safety-net topics (SNAP, uninsured kids, under 20),
   Aziz reshares and gas prices.
 - Midday posts did best (median 49), then evening (36), then morning (27). From Dec 7 the calendar runs **2 a day,
   midday and evening**.

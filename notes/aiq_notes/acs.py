@@ -29,3 +29,24 @@ def load_state(table, year):
     d["st"] = d.GEO_ID.str[-2:].map(FIPS)
     d.loc[d.GEO_ID == "0100000US", "st"] = "US"
     return d.set_index("st")
+
+
+def fetch_county(table, year):
+    """5-year estimates for every county (ACS 1-year only covers counties of 65,000+)."""
+    DIR.mkdir(parents=True, exist_ok=True)
+    out = DIR / f"{table}_5y{year}_county.dat"
+    url = (f"https://www2.census.gov/programs-surveys/acs/summary_file/{year}/table-based-SF/"
+           f"data/5YRData/acsdt5y{year}-{table}.dat")
+    cmd = f"curl -sSf -m 900 '{url}' | awk -F'|' 'NR==1 || $1 ~ /^0500000US|^0100000US/' > '{out}'"
+    subprocess.run(cmd, shell=True, check=True)
+    return out
+
+
+def load_county(table, year):
+    """County rows indexed by integer FIPS (0 = United States)."""
+    p = DIR / f"{table}_5y{year}_county.dat"
+    if not p.exists():
+        fetch_county(table, year)
+    d = pd.read_csv(p, sep="|", dtype=str)
+    d["fips"] = d.GEO_ID.str[-5:].where(d.GEO_ID.str.startswith("0500000US"), "0").astype(int)
+    return d.set_index("fips")
