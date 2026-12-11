@@ -207,7 +207,7 @@ The federal government now spends ${k['int_now']:.2f} trillion a year on interes
         "BEA Q3 2026; interest passed defense in 2024 and the gap keeps widening.", "new chart: BEA")
     # Thu Dec 17
     add("Incomes", ch["nw"], f"""
-American households are now worth a combined ${k['nw']:.1f} trillion, a record and up from ${k['nw2020']:.0f} trillion at the start of 2020. The bottom half of households hold {k['b50']:.1f}% of it.""",
+American households are now worth a combined ${k['nw']:.1f} trillion, the most on record. The bottom half of households hold {k['b50']:.1f}% of it.""",
         "Fed Q2 2026 record; wealth-record notes scored 100.", "big stat: Fed")
     add("Incomes", ch["apr"], f"""
 The average interest rate on a credit card is now {k['apr']:.1f}%, up from {k['apr2021']:.1f}% in 2021. The families paying it are the ones carrying a balance from month to month, and they're usually the ones with the least cushion to begin with.""",

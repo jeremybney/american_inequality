@@ -58,11 +58,11 @@
   "time_et": "11:40 AM",
   "block": "midday",
   "status": "Scheduled",
-  "pillar": "Incomes",
-  "text": "Since 1984, GDP per person in America has doubled after inflation, while median household income is up 41%. Most of that growth went somewhere other than the typical family's paycheck.",
-  "chart": "charts/2026-12-07/gdp_vs_median_income.png",
-  "why_now": "Capital-vs-labor theme.",
-  "source_kind": "new chart: BEA + Census"
+  "pillar": "Education",
+  "text": "In Arlington County, Virginia, 77% of adults have a bachelor's degree. In 404 counties across America, fewer than 15% do.\n\nThe counties with the most college graduates also tend to have the highest-paying jobs.",
+  "chart": "charts/2026-12-07/county_bachelors.png",
+  "why_now": "County map (Jeremy asked for more county detail); ACS 5-year.",
+  "source_kind": "map: ACS 5-year counties"
  },
  {
   "id": "20261209-3",
@@ -137,10 +137,10 @@
   "block": "midday",
   "status": "Scheduled",
   "pillar": "Incomes",
-  "text": "About 1 in 4 households in DC, Massachusetts and New Jersey now earn more than $200,000 a year. In Mississippi and West Virginia it's about 1 in 16.",
-  "chart": "charts/2026-12-07/households_200k.png",
-  "why_now": "ACS 2025; one map this week (maps were the weakest format).",
-  "source_kind": "new map: Census ACS"
+  "text": "In Loudoun County, Virginia, 45% of households earn $200,000 or more a year. In 1,194 counties, fewer than 5% do.\n\nAbout 13% of all American households earn that much, and this map shows how concentrated they are in a handful of metro areas.",
+  "chart": "charts/2026-12-07/county_households_200k.png",
+  "why_now": "Replaces the $200K state map (DC vs states); ACS 5-year county detail.",
+  "source_kind": "map: ACS 5-year counties"
  },
  {
   "id": "20261212-3",
