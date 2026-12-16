@@ -73,6 +73,18 @@ When the user says "apply my script edits":
    and send the new MP4.
 
 ### Ready to save (the final cut on the author's phone)
+**10-day retention (Dec 2026, the author's request; the page lagged with a dozen videos on it).**
+Each `final_video` and voice recording is deleted 10 days after `rendered_at`. At the start of
+every queue task ("run the next article", "apply my script edits", "sync my voiceovers"):
+`list` the queue and the asset store (`Artifact` `action: "list"`, `scope: "assets"`); for every
+item whose `final_video.rendered_at` is more than 10 days old, delete its `final_video.asset_id`
+and `voiceover.asset_id` assets (Artifact `action: "delete"`, `path: <id>`), then `update` the
+item (pinned) with `final_video` kept but `asset_id`/`url` set to null and `deleted_at` set, and
+the same for `voiceover`. Also delete assets no item points at (old recordings that were
+replaced). The page shows each card's deletion date, plays a video only when tapped, and has a
+"Delete N expired videos" button for the author. A deleted video comes back only by re-rendering
+(stock clips and voice audio are not committed, so a fresh container must re-fetch them).
+
 The author saves videos to their phone from the **Ready to save** section at the top of the
 Shorts Queue, not from chat. **After every full render** (new video, edits, voice sync, music
 change), put that render there:
