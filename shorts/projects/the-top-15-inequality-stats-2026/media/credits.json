@@ -1,0 +1,62 @@
+{
+  "cover.jpg": {
+    "credit": "Image: American Inequality",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/e5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg"
+  },
+  "article_01.jpeg": {
+    "credit": "Source: Pexels",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/e5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg"
+  },
+  "article_02.png": {
+    "credit": "Source: American Inequality (data pulled from FRED)",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/d5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png"
+  },
+  "article_03.png": {
+    "credit": "Source: American Inequality (data pulled from FRED)",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/aeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png"
+  },
+  "article_04.png": {
+    "credit": "Source: American Inequality (data pulled from Our World in Data)",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/cb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png"
+  },
+  "article_05.jpeg": {
+    "credit": "Source: American Inequality (data pulled from FRED)",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/d732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg"
+  },
+  "article_06.png": {
+    "credit": "Source: American Inequality (data pulled from ACS)",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png"
+  },
+  "article_07.png": {
+    "credit": "Jimmy Breslin. Source: NYTimes (obituary)",
+    "url": "https://substack-post-media.s3.amazonaws.com/public/images/6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png"
+  },
+  "keys.mp4": {
+    "credit": "Video: Roque_dg (Pixabay)",
+    "url": "https://pixabay.com/videos/id-198888/"
+  },
+  "chicago.mp4": {
+    "credit": "Video: conghuynh8 (Pixabay)",
+    "url": "https://pixabay.com/videos/id-264948/"
+  },
+  "stocks.mp4": {
+    "credit": "Video: Peterroyce (Pixabay)",
+    "url": "https://pixabay.com/videos/id-191304/"
+  },
+  "commuters.mp4": {
+    "credit": "Video: LaDoncella (Pixabay)",
+    "url": "https://pixabay.com/videos/id-273582/"
+  },
+  "grads.jpg": {
+    "credit": "Photo: Yinan Chen, Public Domain (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Camp_Randall_Stadium_during_graduation_-_graduates_getting_into_seats.jpg"
+  },
+  "boston.jpg": {
+    "credit": "Photo: StephySly, CC BY-SA 3.0 (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Back_Bay_Birds_Eye_Series_3.JPG"
+  },
+  "newton.mp4": {
+    "credit": "Video: Engin_Akyurt (Pixabay)",
+    "url": "https://pixabay.com/videos/id-63039/"
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "audience": "everyone",
+  "audience_before_archived": null,
+  "canonical_url": "https://americaninequality.substack.com/p/the-top-15-inequality-stats-2026",
+  "default_comment_sort": null,
+  "editor_v2": false,
+  "exempt_from_archive_paywall": false,
+  "free_unlock_required": false,
+  "id": 229176134,
+  "podcast_art_url": null,
+  "podcast_duration": null,
+  "podcast_preview_upload_id": null,
+  "podcast_upload_id": null,
+  "podcast_url": null,
+  "post_date": "2026-12-16T15:20:26.461Z",
+  "updated_at": "2026-12-16T15:21:16.726Z",
+  "publication_id": 267573,
+  "search_engine_description": null,
+  "search_engine_title": null,
+  "section_id": null,
+  "should_send_free_preview": false,
+  "show_guest_bios": true,
+  "slug": "the-top-15-inequality-stats-2026",
+  "social_title": null,
+  "subtitle": "Learning from Jimmy Breslin and the drunkard who lost his keys",
+  "teaser_post_eligible": true,
+  "title": "The 15 Inequality Stats that Defined 2026",
+  "type": "newsletter",
+  "video_upload_id": null,
+  "write_comment_permissions": "everyone",
+  "meter_type": "none",
+  "live_stream_id": null,
+  "is_published": true,
+  "restacks": 19,
+  "reactions": {
+    "\u2764": 23
+  },
+  "top_exclusions": [],
+  "pins": [],
+  "section_pins": [],
+  "has_shareable_clips": false,
+  "previous_post_slug": "what-new-parents-need-most-givedirectly-healthcare-cash",
+  "next_post_slug": null,
+  "cover_image": "https://substackcdn.com/image/fetch/$s_!S7kL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg",
+  "cover_image_is_square": false,
+  "cover_image_is_explicit": false,
+  "videoUpload": null,
+  "podcastFields": {
+    "post_id": 229176134,
+    "podcast_episode_number": null,
+    "podcast_season_number": null,
+    "podcast_episode_type": null,
+    "should_syndicate_to_other_feed": null,
+    "syndicate_to_section_id": null,
+    "hide_from_feed": false,
+    "free_podcast_url": null,
+    "free_podcast_duration": null,
+    "preview_contains_ad": false,
+    "was_imported_self_serve_sync": false,
+    "draft_free_podcast_url": null,
+    "draft_free_podcast_duration": null
+  },
+  "podcastUpload": null,
+  "podcastPreviewUpload": null,
+  "voiceover_upload_id": null,
+  "voiceoverUpload": null,
+  "has_voiceover": false,
+  "description": "Learning from Jimmy Breslin and the drunkard who lost his keys",
+  "body_html": "<p>When I was working at the Fed, I heard a story that changed the way I think about inequality. I was part of a team created after the 2008 financial crisis to figure out where the next financial crisis was coming from and how to stop it. We brought in new datasets the Fed had never used before to help shed light on problems that had previously been left in the dark. My boss at the time told me a story of a policeman who comes across a drunkard at night searching underneath a lamp post for something.</p><div class=\"pullquote\"><p>\ud83d\udcda While you\u2019re here, make sure to pre-order your copy of <a href=\"https://www.amazon.com/dp/1541705874?\">The Opportunity Map</a>. I\u2019m giving away lots of <a href=\"https://www.theopportunitymap.com/#preorder\">great content</a> for people who order today. \ud83d\udcda </p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://www.amazon.com/dp/1541705874?&quot;,&quot;text&quot;:&quot;Order Jeremy's book&quot;,&quot;action&quot;:null,&quot;class&quot;:&quot;button-wrapper&quot;}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary button-wrapper\" href=\"https://www.amazon.com/dp/1541705874?\"><span>Order Jeremy's book</span></a></p></div><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!S7kL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!S7kL!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 424w, https://substackcdn.com/image/fetch/$s_!S7kL!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 848w, https://substackcdn.com/image/fetch/$s_!S7kL!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!S7kL!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 1456w\" sizes=\"100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!S7kL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg\" width=\"1124\" height=\"750\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/e5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:750,&quot;width&quot;:1124,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;Man Standing Under Lamppost \u00b7 Free Stock Photo&quot;,&quot;title&quot;:&quot;Man Standing Under Lamppost \u00b7 Free Stock Photo&quot;,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:true,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"Man Standing Under Lamppost \u00b7 Free Stock Photo\" title=\"Man Standing Under Lamppost \u00b7 Free Stock Photo\" srcset=\"https://substackcdn.com/image/fetch/$s_!S7kL!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 424w, https://substackcdn.com/image/fetch/$s_!S7kL!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 848w, https://substackcdn.com/image/fetch/$s_!S7kL!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!S7kL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5b61166-a76c-498a-8a84-258bccb58eee_1124x750.jpeg 1456w\" sizes=\"100vw\" fetchpriority=\"high\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Source: <a href=\"https://www.pexels.com/photo/man-standing-under-lamppost-2210945/\">Pexels</a></figcaption></figure></div><p>The policeman asks the drunkard, \u201cHave you lost something?\u201d</p><p>The drunkard replies, \u201cYes, I\u2019ve lost my keys,\u201d and keeps fumbling around.</p><p>The policeman starts helping out and after a few moments he looks up and says, \u201cAre you sure you lost your keys here?\u201d</p><p>\u201cWell, no,\u201d the drunkard said, \u201cI think I lost them somewhere over there, but this is the only place where there\u2019s any light.\u201d</p><p>We look at what we can see. We can measure the unemployment rate. We can see the minimum wage. We can calculate the poverty line. We use the data we have. But it often causes us to miss anything outside that glow.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!AprC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!AprC!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 424w, https://substackcdn.com/image/fetch/$s_!AprC!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 848w, https://substackcdn.com/image/fetch/$s_!AprC!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 1272w, https://substackcdn.com/image/fetch/$s_!AprC!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 1456w\" sizes=\"100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!AprC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png\" width=\"1456\" height=\"932\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/d5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:932,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:&quot;&quot;,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!AprC!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 424w, https://substackcdn.com/image/fetch/$s_!AprC!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 848w, https://substackcdn.com/image/fetch/$s_!AprC!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 1272w, https://substackcdn.com/image/fetch/$s_!AprC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5098153-e232-4e8c-9792-93b320a12aa7_1700x1088.png 1456w\" sizes=\"100vw\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Source: <a href=\"https://americaninequality.substack.com/subscribe\">American Inequality</a> (data pulled from FRED)</figcaption></figure></div><p>I\u2019ve been writing this newsletter for 6 years and trying to make sure we look outside that traditional light. I\u2019ve spent the last 2 years traveling across the country talking with coal miners in West Virginia, pastors in Mississippi, and preschool teachers in South Dakota to try to find some new data often missed in national statistics, and I\u2019ve realized that we keep trying to  look for answers where WE have the light. We hold up shining examples of the Nordics on social welfare or Japan on high speed rail or the UK on healthcare. We have data on the efficacy of these programs. Economists and policymakers love to hold these up at big national conferences because this is where they know to look. But go and tell someone in a southern, rural, majority-Black county that they just need to follow Denmark\u2019s example, and they will politely send you on your way.</p><p>But even worse than a polite dismissal is the belief that there is no hope. After searching in all of the wrong places, the drunkard eventually believes that he will never find his keys, no matter how hard he looks. When I spoke with migrant farmers in southern California, they lamented how they were always told from outsiders to pursue big solar projects or luxury tourism or big waste removal projects. But they would explain how they are farmers - they are great with their hands, they have a keen sense of quality control, they are great at execution of detailed tasks. But all of these outside initiatives had led them to believe that, no matter what they tried, there was no way to path to upward mobility. Everything was damned to fail. </p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://www.amazon.com/dp/1541705874?&quot;,&quot;text&quot;:&quot;Pre-order The Opportunity Map&quot;,&quot;action&quot;:null,&quot;class&quot;:&quot;button-wrapper&quot;}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary button-wrapper\" href=\"https://www.amazon.com/dp/1541705874?\"><span>Pre-order The Opportunity Map</span></a></p><p>What I heard in those conversations was that local leaders want to shine a light on a much broader swath of America. They want see if there are solutions hiding in the regions that we so often overlook which may hold the keys to <em>their problems, </em>and not somebody else\u2019s. </p><p>In 2026, here are some stats I kept returning to that helped me identify the communities we so often overlook, the ones being left out of the economy. Because what we see in the absence helps define the entire picture. </p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!XltD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!XltD!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 424w, https://substackcdn.com/image/fetch/$s_!XltD!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 848w, https://substackcdn.com/image/fetch/$s_!XltD!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 1272w, https://substackcdn.com/image/fetch/$s_!XltD!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!XltD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png\" width=\"1456\" height=\"932\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/aeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:932,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:&quot;&quot;,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!XltD!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 424w, https://substackcdn.com/image/fetch/$s_!XltD!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 848w, https://substackcdn.com/image/fetch/$s_!XltD!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 1272w, https://substackcdn.com/image/fetch/$s_!XltD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faeec9081-bbfc-4ee8-961c-e5192b8d8516_1700x1088.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Source: <a href=\"https://americaninequality.substack.com/subscribe\">American Inequality</a> (data pulled from FRED)</figcaption></figure></div><h1><strong>The Top 15 Inequality Stats of 2026</strong></h1><ol><li><p>The typical first-time homebuyer in America is <a href=\"https://substack.com/@jeremybney/note/c-390676900?r=6x58d&amp;utm_source=notes-share-action&amp;utm_medium=web\">now 40 years old</a>. In 1981 it was 29. There are now <a href=\"https://substack.com/@jeremybney/note/c-401789676?r=6x58d&amp;utm_source=notes-share-action&amp;utm_medium=web\">20 counties</a> in America where the typical home is worth more than $1 million, up from 8 in 2019. We have also never seen this many all-cash buyers. </p></li><li><p>In June, the <a href=\"https://www.npr.org/2026/08/18/nx-s1-5910677\">unemployment rate for recent college grads</a> was 5.7%, compared with 4.1% for all workers. Historically that has been flipped.</p></li><li><p>SNAP enrollment fell by <a href=\"https://www.newsweek.com/snap-benefits-update-map-shows-states-with-biggest-enrollment-decline-12353832\">6 million</a> from May 2025 to May 2026. In Arizona, enrollment fell by more than half in 12 months. </p></li><li><p><a href=\"https://www.bostonfed.org/news-and-events/news/2026/08/mass-echos-wealth-survey-median-family-net-wealth-economic-disparities.aspx\">In Boston</a>, White wealth is now $549,000 whereas Black wealth is just $7,800.</p></li><li><p>In Chicago, a nine-mile drive now costs you 30 years of life. Residents of Streeterville live to about 90, while those in Englewood live to about 60, <a href=\"https://news.wttw.com/2019/06/06/chicago-has-largest-life-expectancy-gap-country-why\">the widest gap</a> among the 500 largest US cities.</p></li><li><p>Americans are saving only <a href=\"https://finance.yahoo.com/economy/articles/americans-savings-hit-troubling-low-111500076.html?guccounter=1\">3.8%</a> of their incomes. Outside of the pandemic this is the lowest on record. </p></li><li><p>In 1965, CEOs on average made 21x the typical worker. Today, it is <a href=\"https://www.epi.org/publication/ceo-pay/\">325x</a> (down from 380x in 2000). Elon Musk\u2019s 2025 pay was 2,522,203 times what the median Tesla worker earned.</p></li><li><p>The top 1% of Americans own 50.9% of all stocks. The bottom half of the country owns 0.6%, which means the <a href=\"https://fred.stlouisfed.org/graph?graph_id=1300500\">top 1%</a> of US households now hold 32.5% of the nation\u2019s wealth, the highest share in Fed records going back to 1989. The bottom half holds 2.3%.</p></li><li><p>More than 1 in 5 working-age adults in Texas has no health insurance. In <a href=\"https://substack.com/@jeremybney/note/c-403633656?r=6x58d&amp;utm_source=notes-share-action&amp;utm_medium=web\">Massachusetts</a> it\u2019s fewer than 1 in 25.</p></li><li><p>In the early 1950s, corporate income taxes made up about a third of federal tax revenue. Today it\u2019s <a href=\"https://substack.com/@jeremybney/note/c-392557029\">14%</a>.</p></li><li><p>In the US, 5.5 of every 1,000 babies die before their first birthday. In <a href=\"https://substack.com/@jeremybney/note/c-401301786?r=6x58d&amp;utm_source=notes-share-action&amp;utm_medium=web\">Japan</a> it\u2019s 1.8.</p></li><li><p>Relatedly, The US spends <a href=\"https://substack.com/@jeremybney/note/c-399623319\">$12,099</a> per person on health care, more than double what Japan spends, and Americans live five fewer years.</p></li><li><p><a href=\"https://www.ctvnews.ca/canada/article/new-report-finds-canadas-richest-billionaires-have-more-wealth-than-the-gdp-of-some-countries/\">12 billionaires</a> together are worth more than the poorest half of humanity, about 4.1 billion people.</p></li><li><p>Wages and salaries now make up <a href=\"https://substack.com/@jeremybney/note/c-406083326\">42%</a> of national income, tied for the lowest share since 1948. In the early 1950s it was above 51%.</p></li><li><p>The richest 1% put out as much carbon as the 5 billion people in the poorest two-thirds of the world. For someone in the bottom 99%, matching one year of a top billionaire\u2019s emissions would take about <a href=\"https://www.oxfam.org/en/press-releases/richest-1-emit-much-planet-heating-pollution-two-thirds-humanity\">1,500 years</a>.</p></li></ol><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!y11m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!y11m!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 424w, https://substackcdn.com/image/fetch/$s_!y11m!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 848w, https://substackcdn.com/image/fetch/$s_!y11m!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 1272w, https://substackcdn.com/image/fetch/$s_!y11m!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!y11m!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png\" width=\"1456\" height=\"932\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/cb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:932,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:&quot;&quot;,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!y11m!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 424w, https://substackcdn.com/image/fetch/$s_!y11m!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 848w, https://substackcdn.com/image/fetch/$s_!y11m!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 1272w, https://substackcdn.com/image/fetch/$s_!y11m!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb97ff47-ba57-4727-b40f-1f0b0b83e615_1700x1088.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Source: <a href=\"https://americaninequality.substack.com/subscribe\">American Inequality</a> (data pulled from Our World in Data)</figcaption></figure></div><p>The whole reason any of this work matters is to remember that there are very real people behind all of these very real numbers. I came across a stat this year that <a href=\"https://jamanetwork.com/journals/jama/fullarticle/2625311\">in Union County</a>, Florida the cancer death rate is triple the national average, coming in at 101.8 deaths per 100,000. I was shocked, so I wanted to find out why people were dying so often from cancer here.</p><p>I got in touch with a woman there and when I called her on the phone she explained the entire calamity to me. Union County is home to Florida\u2019s largest state prison and the only inmate cancer treatment center in the state. However, the center is drastically underfunded. Inmates are shipped there from across the state and end up suffering without care for far too long before their cancer is treated. In this community 75 miles west of Jacksonville, prisoners are effectively left there to die. But the story didn\u2019t stop there. The woman also revealed a whole catastrophe of privately funded prisons and healthcare systems cutting costs that left thousands of bodies in its wake. If you want to hear more about the story of her son, Cameron, (and how the prison not only failed to give him life saving care, but also accidentally castrated him) you can <a href=\"https://www.theopportunitymap.com/#preorder\">read it here in the pre-order giveaways.</a></p><p>Jeremy here - thank you for being such a supportive reader. Without your help, this article would not be possible. Please send to a friend or upgrade for more access today.</p><p>Inequality isn\u2019t only a question of principles or a list of stats\u2014it threatens the very heart of American ingenuity. A 2019 paper in the <em>Quarterly Journal of Economics</em> found that children born into rich families are<a href=\"https://mitsloan.mit.edu/ideas-made-to-matter/lost-einsteins-us-may-have-missed-out-millions-inventors\"> 10-times</a> more likely to become inventors than children from families in the bottom 50 percent of the income distribution. Researchers identified that high-income students started more companies, filed more patents, and logged more scientific breakthroughs than their low-income peers, but the team of researchers attributed this gap to factors in the community and not to innate differences in abilities. Math scores of low-income and high-income students were the same, but only the high-income students had resources to turn those skills into inventions.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!rQkH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!rQkH!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 424w, https://substackcdn.com/image/fetch/$s_!rQkH!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 848w, https://substackcdn.com/image/fetch/$s_!rQkH!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!rQkH!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!rQkH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg\" width=\"1456\" height=\"932\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/d732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:932,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:183351,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:&quot;&quot;,&quot;type&quot;:&quot;image/jpeg&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:&quot;https://americaninequality.substack.com/i/229176134?img=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg&quot;,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!rQkH!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 424w, https://substackcdn.com/image/fetch/$s_!rQkH!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 848w, https://substackcdn.com/image/fetch/$s_!rQkH!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!rQkH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd732c433-006c-4afc-bb70-de4d5f2910f1_1700x1088.jpeg 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Source: <a href=\"https://americaninequality.substack.com/subscribe\">American Inequality</a> (data pulled from FRED)</figcaption></figure></div><p>This result implies there are many \u2018Lost Einsteins\u2019 \u2013 people who would have had high-impact inventions had they become inventors, <a href=\"https://opportunityinsights.org/paper/losteinsteins/\">Raj Chetty</a> wrote in his paper on the topic. His analysis showed that the rate of \u201cinnovation in the U.S. would quadruple\u201d if low-income families were exposed to greater opportunity in their communities. \u201cOur results suggest that improving opportunities for disadvantaged children may be valuable not just to reduce disparities but also to spur greater innovation and growth.\u201d </p><p>America is full of Lost Einsteins. We sabotage our ability to make quantum leaps forward when we fail to create opportunity equally across the country. But when we invest in jobs, healthcare, wages, education, and housing in equal measure throughout the nation, we can manifest greater American innovation.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!Edh9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!Edh9!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 424w, https://substackcdn.com/image/fetch/$s_!Edh9!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 848w, https://substackcdn.com/image/fetch/$s_!Edh9!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!Edh9!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!Edh9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png\" width=\"1456\" height=\"1028\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:1028,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:&quot;&quot;,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!Edh9!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 424w, https://substackcdn.com/image/fetch/$s_!Edh9!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 848w, https://substackcdn.com/image/fetch/$s_!Edh9!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 1272w, https://substackcdn.com/image/fetch/$s_!Edh9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11ab600f-473b-43c2-8a79-5fc4325aa9a4_1700x1200.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Source: <a href=\"https://americaninequality.substack.com/subscribe\">American Inequality</a> (data pulled from ACS)</figcaption></figure></div><p>One of the best ways to find these overlooked communities and Lost Einsteins in America is to be like Jimmy Breslin. </p><p>I heard about Jimmy Breslin in grad school from a professor of mine who was a former speechwriter for President Obama. Jimmy Breslin was a Pulitzer prize winning journalist who wrote for the <em>New York Herald Tribune.</em> In November 1963 when President Kennedy was assassinated in Dallas, the entire universe of journalists swarmed on the region. They wrote about the umbrella man, they interviewed LBJ\u2019s staff, they penned stories about the blood on Jackie\u2019s pink dress. </p><p>But Jimmy Breslin did something different. </p><p>When JFK was lowered into the ground on November 26, 1963, every reporter crowded around the grave area snapping pictures and writing anecdotes on their notepads. But Jimmy snuck away and found a man named Clifton Pollard, the Arlington National Cemetery equipment operator who dug Kennedy\u2019s grave. Clifton was 42 then and earned $3.01 per hour on the day he dug his grave near the Tomb of the Unknown Solider. He didn\u2019t know who he was digging the grave for at the time, but he used the same care and hard work that he deployed for every person buried at America\u2019s nationally revered grave site. Later that day when he came back to JFK\u2019s grave after everyone left, he stooped for a moment and said, \u201cIt\u2019s an honor.\u201d</p><p>Jimmy Breslin looked at this national story from an angle that nobody else did. His story in <em>The Herald</em> titled \u201cIt\u2019s an Honor\u201d became the most famous account of JFK\u2019s funeral and ran for weeks across various papers. To this day, it is still one of the most beautiful accounts of this tragic moment in American history. <a href=\"https://loa-shared.s3.us-west-2.amazonaws.com/static/pdf/Breslin-Its-an-Honor.pdf\">You can read the full article here. </a>When I teach my class at Columbia each year I always make sure to tell the students to be like Jimmy Breslin.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!xDYg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png\" data-component-name=\"Image2ToDOM\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!xDYg!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 424w, https://substackcdn.com/image/fetch/$s_!xDYg!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 848w, https://substackcdn.com/image/fetch/$s_!xDYg!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 1272w, https://substackcdn.com/image/fetch/$s_!xDYg!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 1456w\" sizes=\"auto, 100vw\"><img src=\"https://substackcdn.com/image/fetch/$s_!xDYg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png\" width=\"650\" height=\"366\" data-attrs=\"{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:366,&quot;width&quot;:650,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:null,&quot;alt&quot;:&quot;&quot;,&quot;title&quot;:&quot;&quot;,&quot;type&quot;:null,&quot;href&quot;:null,&quot;belowTheFold&quot;:true,&quot;topImage&quot;:false,&quot;internalRedirect&quot;:null,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}\" class=\"sizing-normal\" alt=\"\" title=\"\" srcset=\"https://substackcdn.com/image/fetch/$s_!xDYg!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 424w, https://substackcdn.com/image/fetch/$s_!xDYg!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 848w, https://substackcdn.com/image/fetch/$s_!xDYg!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 1272w, https://substackcdn.com/image/fetch/$s_!xDYg!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8c9ae2-2707-4dcc-a6c6-605855f8d0fb_650x366.png 1456w\" sizes=\"auto, 100vw\" loading=\"lazy\"></picture><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" stroke-width=\"1.5\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-noB79L\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a><figcaption class=\"image-caption\">Jimmy Breslin. Source: <a href=\"https://www.nytimes.com/2017/03/19/business/media/jimmy-breslin-dead-ny-columnist-author.html\">NYTimes</a> (obituary)</figcaption></figure></div><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://americaninequality.substack.com/subscribe?&quot;,&quot;text&quot;:&quot;Subscribe now&quot;,&quot;action&quot;:null,&quot;class&quot;:&quot;button-wrapper&quot;}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary button-wrapper\" href=\"https://americaninequality.substack.com/subscribe?\"><span>Subscribe now</span></a></p><p>But how do you look where no one is looking? For me, the answer is compare and contrast. I\u2019ve created over 2,000 maps and charts for this newsletter and one thing that I learned early on was to redirect my eye <em>away</em> from the areas glowing red with strife. So often we focus on the places that it makes it easier to see the common trend. But some of the most interesting insights emerge from the outliers - the small spots in blue that seem to be defying all odds. What would happen if we let those exceptions rewrite the rules? </p><p>Opportunity doesn\u2019t follow a singular path. It takes unexpected routes, it hides in unlikely corners, and it often sprouts in the exact places we aren\u2019t looking. While it\u2019s more convenient to create a sweeping national narrative that offers one solution to America\u2019s greatest challenges, the differences in our local communities mean we need a more tailored approach. It feels like there is a refreshed sense of possibility in America. I\u2019m excited for so many of you to read my <a href=\"https://www.amazon.com/dp/1541705874?\">upcoming book</a>, which is about finding those unlikely success stories and seeing what happens when we do in fact let the exceptions rewrite the rules. </p><p style=\"text-align: center;\">***</p><p><em>Thanks for a great 2026. Talk soon.</em> </p><div><hr></div><h3><strong>INTERESTING ON THE WEB</strong></h3><ul><li><p>Decades of wealth inequality has cost social security 25 years of solvency - <a href=\"https://truthout.org/articles/decades-of-wealth-inequality-has-cost-social-security-25-years-of-solvency/\">TruthOut</a></p></li><li><p>Great interview with Mona Chalabi about what it means to be a data journalist focused on wealth inequality - <a href=\"https://novaramedia.com/2026/11/29/data-journalist-the-truth-about-inequality/\">Novara Media</a></p></li><li><p>When data centers meet desperation - <a href=\"https://www.bostonglobe.com/2026/12/07/metro/sutton-data-center-town-budget/\">Boston Globe</a></p></li><li><p>A talk I gave at the Fed\u2019s Flourishing Neighborhoods conference - <a href=\"https://www.youtube.com/watch?v=cIyi0vUF1jM\">YouTube</a></p></li><li><p>The shame of education and widening inequality with <span class=\"mention-wrap\" data-attrs=\"{&quot;name&quot;:&quot;Robert Reich&quot;,&quot;id&quot;:626319,&quot;type&quot;:&quot;user&quot;,&quot;url&quot;:null,&quot;photo_url&quot;:&quot;https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5582b81e-dbe9-404f-8754-98d335acb326_1572x1162.png&quot;,&quot;uuid&quot;:&quot;25b91ed5-a848-4d73-a4f1-4b12e79ddd47&quot;}\" data-component-name=\"MentionToDOM\"></span> - <a href=\"https://robertreich.substack.com/p/wealth-and-poverty-class-13-the-shame\">Substack</a></p></li></ul>",
+  "has_dynamic_content": false,
+  "truncated_body_text": "When I was working at the Fed, I heard a story that changed the way I think about inequality. I was part of a team created after the 2008 financial crisis to figure out where the next financial crisis was coming from and how to stop it. We brought in new datasets the Fed had never used before to help shed light on problems that had previously been left \u2026",
+  "wordcount": 2121,
+  "post_preview_limit": null,
+  "language": "en",
+  "postTags": [
+    {
+      "id": "1df31052-5776-4a8e-932d-6968864eb249",
+      "publication_id": 267573,
+      "name": "Labor",
+      "slug": "labor",
+      "hidden": false
+    },
+    {
+      "id": "41395506-40bd-4270-b6fb-1d7d96acce88",
+      "publication_id": 267573,
+      "name": "U.S. Politics",
+      "slug": "us-politics",
+      "hidden": false
+    },
+    {
+      "id": "45d23bee-1b3a-4c0b-96d7-74424f844681",
+      "publication_id": 267573,
+      "name": "Inequality",
+      "slug": "inequality",
+      "hidden": false
+    },
+    {
+      "id": "713eea61-8117-4fdd-80da-0fd4e458a16e",
+      "publication_id": 267573,
+      "name": "Healthcare",
+      "slug": "healthcare",
+      "hidden": false
+    },
+    {
+      "id": "78d910e2-6fde-47a5-9f8c-84d25e7d21de",
+      "publication_id": 267573,
+      "name": "Housing",
+      "slug": "housing",
+      "hidden": false
+    },
+    {
+      "id": "d0d9619c-35d0-42d2-b436-2353718c0c26",
+      "publication_id": 267573,
+      "name": "business",
+      "slug": "business",
+      "hidden": false
+    },
+    {
+      "id": "d57d3a25-51d7-43c5-892e-5c3f541d9f7d",
+      "publication_id": 267573,
+      "name": "The Opportunity Map",
+      "slug": "the-opportunity-map",
+      "hidden": false
+    }
+  ],
+  "postCountryBlocks": [],
+  "disable_drop_cap": false,
+  "cover_image_crop": null,
+  "headlineTest": null,
+  "coverImagePalette": {
+    "Vibrant": {
+      "rgb": [
+        127.5,
+        127.5,
+        127.5
+      ],
+      "population": 0
+    },
+    "DarkVibrant": {
+      "rgb": [
+        66.3,
+        66.3,
+        66.3
+      ],
+      "population": 0
+    },
+    "LightVibrant": {
+      "rgb": [
+        188.7,
+        188.7,
+        188.7
+      ],
+      "population": 0
+    },
+    "Muted": {
+      "rgb": [
+        124,
+        124,
+        124
+      ],
+      "population": 72
+    },
+    "DarkMuted": {
+      "rgb": [
+        68,
+        68,
+        68
+      ],
+      "population": 214
+    },
+    "LightMuted": {
+      "rgb": [
+        189,
+        189,
+        189
+      ],
+      "population": 140
+    }
+  },
+  "publishedBylines": [
+    {
+      "id": 11624125,
+      "name": "Jeremy Ney",
+      "handle": "jeremybney",
+      "photo_url": "https://substackcdn.com/image/fetch/$s_!LMzS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5fd31dcd-eff9-4585-b5a0-fc00ebf53e47_332x332.png",
+      "bio": "Author of The Opportunity Map, Columbia prof, former Fed. You've seen these maps.",
+      "profile_set_up_at": "2021-06-29T14:33:27.162Z",
+      "reader_installed_at": "2022-03-29T00:47:52.882Z",
+      "publicationUsers": [
+        {
+          "id": 236337,
+          "user_id": 11624125,
+          "publication_id": 267573,
+          "role": "admin",
+          "public": true,
+          "is_primary": true,
+          "publication": {
+            "id": 267573,
+            "name": "American Inequality",
+            "subdomain": "americaninequality",
+            "custom_domain": null,
+            "custom_domain_optional": false,
+            "hero_text": "Mapping the country's greatest economic challenges",
+            "logo_url": "https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca313513-016e-48f0-9e6f-ef172c82864f_1252x1252.png",
+            "author_id": 11624125,
+            "primary_user_id": 11624125,
+            "theme_var_background_pop": "#2096FF",
+            "created_at": "2021-01-21T21:08:07.518Z",
+            "email_from_name": "Jeremy Ney",
+            "copyright": "Jeremy Ney",
+            "founding_plan_name": "Premium Access",
+            "community_enabled": true,
+            "invite_only": false,
+            "payments_state": "enabled",
+            "language": null,
+            "explicit": false,
+            "homepage_type": "magaziney",
+            "is_personal_mode": false,
+            "logo_url_wide": "https://substack-post-media.s3.amazonaws.com/public/images/d08f70b8-7140-4c87-9c25-f0ccf066820b_1642x486.png"
+          }
+        }
+      ],
+      "is_guest": false,
+      "bestseller_tier": 100,
+      "status": {
+        "bestsellerTier": 100,
+        "subscriberTier": null,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "bestseller",
+          "tier": 100
+        },
+        "subscriber": null
+      }
+    }
+  ],
+  "reaction": null,
+  "reaction_count": 23,
+  "comment_count": 3,
+  "child_comment_count": 3,
+  "audio_items": [
+    {
+      "post_id": 229176134,
+      "voice_id": "en-US-OnyxTurboMultilingualNeural",
+      "audio_url": "https://substack-video.s3.amazonaws.com/video_upload/post/229176134/tts/7281ea52-68a3-4a8a-9065-ab51dd60631c/en-US-OnyxTurboMultilingualNeural.mp3",
+      "type": "tts",
+      "status": "completed"
+    }
+  ],
+  "tts_on_demand": false,
+  "vg_wort_pixel_url": null,
+  "is_geoblocked": false,
+  "sponsorshipEditionBanner": null,
+  "is_editor_preview": false,
+  "hasCashtag": false,
+  "unlockedWithIP": false,
+  "unlockedWithCampaign": false,
+  "themeVariables": {
+    "color_theme_bg_pop": "#fc5528",
+    "background_pop": "#fc5528",
+    "color_theme_bg_web": null,
+    "cover_bg_color": "#FFFFFF",
+    "cover_bg_color_secondary": "#f0f0f0",
+    "background_pop_darken": "#fc410f",
+    "print_on_pop": "#ffffff",
+    "color_theme_bg_pop_darken": "#fc410f",
+    "color_theme_print_on_pop": "#ffffff",
+    "color_theme_bg_pop_20": "rgba(252, 85, 40, 0.2)",
+    "color_theme_bg_pop_30": "rgba(252, 85, 40, 0.3)",
+    "print_pop": "#fc5528",
+    "color_theme_accent": "#fc5528",
+    "cover_print_primary": "#363737",
+    "cover_print_secondary": "#757575",
+    "cover_print_tertiary": "#b6b6b6",
+    "cover_border_color": "#fc5528",
+    "font_family_headings_preset": "'SF Pro Display', -apple-system, system-ui, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "font_weight_headings_preset": 700,
+    "font_family_body_preset": "Lora,sans-serif",
+    "font_weight_body_preset": 400,
+    "font_family_section_headings_preset": "'SF Pro Display', -apple-system, system-ui, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "font_weight_section_headings_preset": 700,
+    "font_preset_heading": "sans",
+    "font_preset_body": "classic_serif",
+    "home_hero": "magazine-5",
+    "home_posts": "custom",
+    "home_show_top_posts": true,
+    "web_bg_color": "#ffffff",
+    "background_contrast_1": "#f0f0f0",
+    "background_contrast_2": "#dddddd",
+    "background_contrast_3": "#b7b7b7",
+    "background_contrast_4": "#929292",
+    "background_contrast_5": "#515151",
+    "color_theme_bg_contrast_1": "#f0f0f0",
+    "color_theme_bg_contrast_2": "#dddddd",
+    "color_theme_bg_contrast_3": "#b7b7b7",
+    "color_theme_bg_contrast_4": "#929292",
+    "color_theme_bg_contrast_5": "#515151",
+    "color_theme_bg_elevated": "#ffffff",
+    "color_theme_bg_elevated_secondary": "#f0f0f0",
+    "color_theme_bg_elevated_tertiary": "#dddddd",
+    "color_theme_detail": "#e6e6e6",
+    "background_contrast_pop": "rgba(252, 85, 40, 0.4)",
+    "color_theme_bg_contrast_pop": "rgba(252, 85, 40, 0.4)",
+    "theme_bg_is_dark": "0",
+    "print_on_web_bg_color": "#363737",
+    "print_secondary_on_web_bg_color": "#868787",
+    "footer_bg_color": "#ffffff",
+    "footer_bg_color_h": "0",
+    "footer_bg_color_s": "0%",
+    "footer_bg_color_l": "100%",
+    "print_on_footer_bg_color": "#363737",
+    "print_secondary_on_footer_bg_color": "#868787",
+    "footer_bg_contrast_1": "#f0f0f0",
+    "footer_bg_contrast_2": "#dddddd",
+    "footer_bg_contrast_3": "#b7b7b7",
+    "footer_bg_contrast_4": "#929292",
+    "footer_bg_elevated": "#ffffff",
+    "footer_bg_elevated_secondary": "#f0f0f0",
+    "footer_bg_elevated_tertiary": "#dddddd",
+    "footer_detail_color": "#e6e6e6",
+    "subscribe_bg_color": "#fafafa",
+    "subscribe_bg_color_h": "0",
+    "subscribe_bg_color_s": "0%",
+    "subscribe_bg_color_l": "98.0392156862745%",
+    "print_on_subscribe_bg_color": "#363737",
+    "print_secondary_on_subscribe_bg_color": "#848585",
+    "subscribe_bg_contrast_1": "#ebebeb",
+    "subscribe_bg_contrast_2": "#d8d8d8",
+    "subscribe_bg_contrast_3": "#b3b3b3",
+    "subscribe_bg_contrast_4": "#909090",
+    "subscribe_bg_elevated": "#fafafa",
+    "subscribe_bg_elevated_secondary": "#ebebeb",
+    "subscribe_bg_elevated_tertiary": "#d8d8d8",
+    "subscribe_detail_color": "#e1e1e1",
+    "background_pop_rgb": "252, 85, 40",
+    "color_theme_bg_pop_rgb": "252, 85, 40",
+    "color_theme_accent_rgb": "252, 85, 40"
+  },
+  "sponsoredTrial": null,
+  "comments": [
+    {
+      "id": 414434534,
+      "body": "I wonder how different this list will be in 2027",
+      "body_json": {
+        "type": "doc",
+        "attrs": {
+          "schemaVersion": "v1",
+          "title": null
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "I wonder how different this list will be in 2027"
+              }
+            ]
+          }
+        ]
+      },
+      "publication_id": 267573,
+      "post_id": 229176134,
+      "user_id": 475712279,
+      "ancestor_path": "",
+      "type": "comment",
+      "deleted": false,
+      "date": "2026-12-16T17:45:25.629Z",
+      "edited_at": null,
+      "status": "published",
+      "pinned_by_user_id": null,
+      "restacks": 1,
+      "name": "Monet",
+      "photo_url": "https://substack-post-media.s3.amazonaws.com/public/images/4ffd71f1-d8eb-4e80-a361-978f16b8f711_1152x1152.jpeg",
+      "handle": "monetallday",
+      "reactor_names": [
+        "Jeremy Ney"
+      ],
+      "reaction": null,
+      "reactions": {
+        "\u2764": 2
+      },
+      "reaction_count": 2,
+      "children": [],
+      "bans": [],
+      "suppressed": false,
+      "user_banned": false,
+      "user_banned_for_comment": false,
+      "user_slug": "monetallday",
+      "metadata": {
+        "is_author": false,
+        "membership_state": "subscribed",
+        "eligibleForGift": false
+      },
+      "user_bestseller_tier": null,
+      "can_dm": true,
+      "userStatus": {
+        "bestsellerTier": null,
+        "subscriberTier": 1,
+        "leaderboard": null,
+        "vip": false,
+        "badge": {
+          "type": "subscriber",
+          "tier": 1,
+          "accent_colors": {
+            "fg": {
+              "light": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              },
+              "dark": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            },
+            "bg": {
+              "light": {
+                "r": 252,
+                "g": 85,
+                "b": 40,
+                "a": 1
+              },
+              "dark": {
+                "r": 252,
+                "g": 85,
+                "b": 40,
+                "a": 1
+              }
+            }
+          }
+        },
+        "subscriber": null
+      },
+      "score": 7,
+      "children_count": 0,
+      "reported_by_user": false,
+      "restacked": false
+    },
+    {
+      "id": 414387528,
+      "body": "The idea that people in one Chicago neighborhood live average 90 years and another neighborhood only 60 years is so important\n\nThe luxury some people have with money and paid vacations and paid sick days and paid Holidays....while others get none of that....and much more\n\nThe infant mortality and lifespan in the USA compared to Japan etc should horrify everyone.\n\nThat's for the information....nowif we could do some real things...",
+      "body_json": {
+        "type": "doc",
+        "attrs": {
+          "schemaVersion": "v1",
+          "title": null
+        },
+        "content": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The idea that people in one Chicago neighborhood live average 90 years and another neighborhood only 60 years is so important"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The luxury some people have with money and paid vacations and paid sick days and paid Holidays....while others get none of that....and much more"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The infant mortality and lifespan in the USA compared to Japan etc should horrify everyone."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "That's for the information....nowif we could do some real things..."
+              }
+            ]
+          }
+        ]
+      },
+      "publication_id": 267573,
+      "post_id": 229176134,
+      "user_id": 277516081,
+      "ancestor_path": "",
+      "type": "comment",
+      "deleted": false,
+      "date": "2026-12-16T16:54:43.001Z",
+      "edited_at": null,
+      "status": "published",
+      "pinned_by_user_id": null,
+      "restacks": 0,
+      "name": "Dodo B Bird",
+      "photo_url": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61427948-ea36-4f66-94d2-f7a88d160d05_144x144.png",
+      "handle": "dodobbird",
+      "reactor_names": [
+        "Jeremy Ney"
+      ],
+      "reaction": null,
+      "reactions": {
+        "\u2764": 2
+      },
+      "reaction_count": 2,
+      "children": [],
+      "bans": [],
+      "suppressed": false,
+      "user_banned": false,
+      "user_banned_for_comment": false,
+      "user_slug": "dodobbird",
+      "metadata": {
+        "is_author": false,
+        "membership_state": null,
+        "eligibleForGift": true,
+        "author_on_other_pub": {
+          "name": "Dodo B Bird",
+          "id": 3181073,
+          "base_url": "https://dodobbird.substack.com"
+        }
+      },
+      "user_bestseller_tier": null,
+      "can_dm": true,
+      "userStatus": {
+        "bestsellerTier": null,
+        "subscriberTier": null,
+        "leaderboard": null,
+        "vip": false,
+        "badge": null,
+        "subscriber": null
+      },
+      "score": 7,
+      "children_count": 0,
+      "reported_by_user": false,
+      "restacked": false
+    }
+  ],
+  "oneOffUnlockOffer": {
+    "eligible": false
+  }
+}
