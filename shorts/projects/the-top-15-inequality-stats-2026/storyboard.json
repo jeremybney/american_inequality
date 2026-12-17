@@ -485,5 +485,142 @@
     "feel": "Relaxed, Grooving",
     "credit": "Music: “Eternity” Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
   },
-  "music_credit": "Music: “Eternity” Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "music_credit": "Music: “Eternity” Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "voiceover": {
+    "source": "elevenlabs",
+    "voice_id": "LN9NrroIIZhpFF0xZmVx",
+    "model_id": "eleven_multilingual_v2",
+    "file": "voiceover_tts.wav",
+    "clean": "voiceover_tts.wav",
+    "mix": "voiceover_tts.wav",
+    "duration": 97.15,
+    "cues": [
+      {
+        "scene": 0,
+        "line": 0,
+        "text": "Here are the top 10 inequality stats that defined 2026.",
+        "start": 0.15,
+        "end": 3.958,
+        "matched": 1.0
+      },
+      {
+        "scene": 1,
+        "line": 0,
+        "text": "Number one. The typical first-time homebuyer in America is now 40 years old. In 1981 it was 29.",
+        "start": 4.378,
+        "end": 10.833,
+        "matched": 1.0
+      },
+      {
+        "scene": 2,
+        "line": 0,
+        "text": "Two. Recent college grads face 5.7% unemployment, higher than the 4.1% for all workers. Historically that has been flipped.",
+        "start": 11.253,
+        "end": 18.73,
+        "matched": 1.0
+      },
+      {
+        "scene": 3,
+        "line": 0,
+        "text": "Three. In Chicago, a nine-mile drive costs you 30 years of life, from about 90 in Streeterville to about 60 in Englewood.",
+        "start": 19.15,
+        "end": 25.559,
+        "matched": 1.0
+      },
+      {
+        "scene": 4,
+        "line": 0,
+        "text": "Four. In Boston, White wealth is now $549,000, while Black wealth is just $7,800.",
+        "start": 25.979,
+        "end": 32.063,
+        "matched": 1.0
+      },
+      {
+        "scene": 5,
+        "line": 0,
+        "text": "Five. In 1965, CEOs made 21 times what the typical worker made. Today it's 325 times.",
+        "start": 32.482,
+        "end": 39.402,
+        "matched": 1.0
+      },
+      {
+        "scene": 6,
+        "line": 0,
+        "text": "Six. The top 1% of Americans own 50.9% of all stocks, while the bottom half owns just 0.6%.",
+        "start": 39.822,
+        "end": 46.742,
+        "matched": 1.0
+      },
+      {
+        "scene": 7,
+        "line": 0,
+        "text": "Seven. Wages now make up just 42% of national income, tied for the lowest share since 1948.",
+        "start": 47.162,
+        "end": 53.013,
+        "matched": 1.0
+      },
+      {
+        "scene": 8,
+        "line": 0,
+        "text": "Eight. In the early 1950s, corporate taxes made up about a third of federal tax revenue. Today it's 14%.",
+        "start": 53.433,
+        "end": 60.167,
+        "matched": 1.0
+      },
+      {
+        "scene": 9,
+        "line": 0,
+        "text": "Nine. America spends $12,099 per person on health care, more than double Japan, and Americans live five fewer years.",
+        "start": 60.587,
+        "end": 67.832,
+        "matched": 1.0
+      },
+      {
+        "scene": 10,
+        "line": 0,
+        "text": "Ten. 12 billionaires together are worth more than the poorest half of humanity, about 4.1 billion people.",
+        "start": 68.251,
+        "end": 74.102,
+        "matched": 1.0
+      },
+      {
+        "scene": 11,
+        "line": 0,
+        "text": "Behind every one of these numbers are real people being left out of the economy, and the gap keeps widening.",
+        "start": 74.523,
+        "end": 79.771,
+        "matched": 1.0
+      },
+      {
+        "scene": 12,
+        "line": 0,
+        "text": "It costs all of us. Kids born into rich families are 10 times more likely to become inventors, even with the same math scores.",
+        "start": 80.191,
+        "end": 87.203,
+        "matched": 1.0
+      },
+      {
+        "scene": 13,
+        "line": 0,
+        "text": "America is full of Lost Einsteins, and finding them means looking where nobody else is looking.",
+        "start": 87.623,
+        "end": 93.428,
+        "matched": 1.0
+      },
+      {
+        "scene": 14,
+        "line": 0,
+        "text": "You can read all the stats on American Inequality.",
+        "start": 93.848,
+        "end": 96.727,
+        "matched": 1.0
+      }
+    ],
+    "lines_generated": 1
+  },
+  "tts": {
+    "pronounce": {
+      "$12,099": "twelve thousand and ninety-nine dollars"
+    }
+  }
 }
