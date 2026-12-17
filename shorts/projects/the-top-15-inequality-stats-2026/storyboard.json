@@ -8,21 +8,21 @@
   },
   "hook": {
     "types": [
-      "lab rat",
-      "expert"
+      "sledgehammer",
+      "insider"
     ],
-    "line": "I've made over 2,000 inequality charts, and these 9 stats defined 2026."
+    "line": "Here are the top 10 inequality stats that defined 2026."
   },
   "notes": [
-    "HOOK OPTIONS. (1, used) Lab rat + expert: \"I've made over 2,000 inequality charts, and these 9 stats defined 2026.\" (2) Mirror + crystal ball: \"Feel like you'll never buy a home? You're not alone, and the data says it's getting worse.\" (3) Expert + insider: \"When I worked at the Fed, we missed whatever wasn't under the lamp post. These 9 stats are what I found outside it.\"",
-    "The loop the hook opens: a countdown of 9 stats, each tagged N OF 9 so viewers stay to the end. It closes on the article's payoff, the Lost Einsteins, and what it takes to find them.",
+    "HOOK (author's): \"Here are the top 10 inequality stats that defined 2026.\" Earlier options: lab rat + expert (\"I've made over 2,000 inequality charts...\"), mirror + crystal ball, expert + insider.",
+    "Countdown of 10 stats tagged N OF 10; closes on the Lost Einsteins. The author removed the article card's line, so the video has no article card.",
     "Nine of the article's fifteen stats, chosen for the strongest visuals and the four article charts. All figures are from the article (Dec 16, 2026). Solo post, so the narration uses 'I'.",
     "VOICE: ElevenLabs, generated only after the author approves the script. Render drafts with the default --voice keep."
   ],
   "post": {
-    "headline": "The 9 inequality stats that defined 2026",
+    "headline": "The top 10 inequality stats of 2026",
     "caption": "The typical first-time homebuyer is now 40. A nine-mile drive in Chicago costs 30 years of life. The top 1% own half of all stocks. These are the numbers that defined inequality in 2026.",
-    "cta": "All 15 stats at the link in bio.",
+    "cta": "All the stats at the link in bio.",
     "hashtags": [
       "inequality",
       "data",
@@ -42,12 +42,12 @@
         1.15
       ],
       "headline": {
-        "text": "The 9 stats that {defined 2026.}"
+        "text": "The top 10 stats that {defined 2026.}"
       },
       "chip": "Year in review · American Inequality",
       "source": "The 15 Inequality Stats that Defined 2026 · American Inequality",
       "say": [
-        "I've made over 2,000 inequality charts, and these 9 stats defined 2026."
+        "Here are the top 10 inequality stats that defined 2026."
       ]
     },
     {
@@ -61,7 +61,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "1 OF 9",
+          "text": "1 OF 10",
           "x": 0.5,
           "y": 0.12,
           "at": 0.2,
@@ -90,12 +90,6 @@
       ]
     },
     {
-      "type": "article_card",
-      "say": [
-        "I spent this year looking for the numbers national statistics usually miss, the ones that show who's being left out."
-      ]
-    },
-    {
       "type": "vbars",
       "title": "Unemployment rate, June 2026",
       "bars": [
@@ -119,7 +113,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "2 OF 9",
+          "text": "2 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -148,7 +142,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "3 OF 9",
+          "text": "3 OF 10",
           "x": 0.5,
           "y": 0.12,
           "at": 0.2,
@@ -190,7 +184,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "4 OF 9",
+          "text": "4 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -262,7 +256,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "5 OF 9",
+          "text": "5 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -288,7 +282,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "6 OF 9",
+          "text": "6 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -322,7 +316,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "7 OF 9",
+          "text": "7 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -348,7 +342,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "8 OF 9",
+          "text": "8 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -374,7 +368,7 @@
       "overlays": [
         {
           "kind": "tag",
-          "text": "9 OF 9",
+          "text": "9 OF 10",
           "x": 0.5,
           "y": 0.1,
           "at": 0.2,
@@ -387,6 +381,37 @@
         "Nine. America spends $12,099 per person on health care, more than double Japan, and Americans live five fewer years."
       ],
       "max_height": 1100
+    },
+    {
+      "type": "photo",
+      "media": "yachts.mp4",
+      "dim": 0.45,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "overlays": [
+        {
+          "kind": "tag",
+          "text": "10 OF 10",
+          "x": 0.5,
+          "y": 0.12,
+          "at": 0.2,
+          "background": "navy",
+          "size": 34
+        },
+        {
+          "kind": "stat",
+          "value": 12,
+          "label": "billionaires worth more than 4.1 billion people",
+          "y": 0.3,
+          "at": 2.0
+        }
+      ],
+      "source": "The 15 Inequality Stats that Defined 2026 · American Inequality",
+      "say": [
+        "Ten. 12 billionaires together are worth more than the poorest half of humanity, about 4.1 billion people."
+      ]
     },
     {
       "type": "news",
@@ -446,9 +471,9 @@
     },
     {
       "type": "outro",
-      "cta": "All 15 stats at the link in bio",
+      "cta": "All the stats at the link in bio",
       "say": [
-        "You can read all 15 stats on American Inequality."
+        "You can read all the stats on American Inequality."
       ]
     }
   ],
