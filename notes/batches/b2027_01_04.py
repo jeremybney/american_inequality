@@ -301,7 +301,7 @@ More and more of American charity now runs through foundations instead of everyd
 
 X_TEXT = {
     "20270104-2": "Tariffs cost the poorest 10% of households about 1.3% of their income, three times the 0.4% hit for the richest 10%, in this chart from @SteveRattner.\n\nFor a family living paycheck to paycheck, $470 a year is a lot harder to absorb.",
-    "20270110-2": "Household debt is the smallest share of the economy since 1998, in this chart from @SteveRattner, mostly because incomes and prices have grown faster than borrowing.\n\nThat doesn't help much if you're paying 21% on a credit card balance.",
+    "20270110-2": "Household debt is the smallest share of the economy since 1998, in this chart from @SteveRattner, mostly because incomes and prices have grown faster than borrowing.\n\nA smaller total doesn't help much if you're paying 21% on a credit card balance.",
 }
 
 
