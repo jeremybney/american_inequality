@@ -194,14 +194,18 @@ def customs():
                                xytext=(_x(s)[-1] - 14, 5.4), color=RED, bold=True)])
 
 
-def interest():
-    i = S("B069RC1Q027SBEA")
-    K.update(int_now=i.iloc[-1], int_q=i.index[-1], int_19=i["2019"].mean(), cc=S("TERMCBCCALLNS").iloc[-1])
-    return C.big_stat(P("stat_nonmortgage_interest"), f"${i.iloc[-1]:,.0f}B",
-                      "Interest Americans pay each year on non-mortgage debt",
-                      f"In 2019 it was ${K['int_19']:,.0f}B. Not adjusted for inflation.",
-                      f"U.S. Bureau of Economic Analysis via FRED (B069RC1Q027SBEA), personal interest payments, annual rate, Q{(i.index[-1].month - 1) // 3 + 1} {i.index[-1].year}",
-                      kicker="Debt")
+def employment():
+    e = S("LNS12300060")
+    prior = e[e.index < "2023-01-01"]   # it has hovered near this level since 2023
+    K.update(ep=e.iloc[-1], ep_m=e.index[-1], ep_since=prior[prior >= e.iloc[-1]].index[-1].year,
+             ep_19=e["2019"].max(), ep_max=e.max(), ep_max_y=e.idxmax().year)
+    e = e[e.index >= "1975-01-01"]
+    return C.lines(P("prime_age_employment"), f"Prime-age employment has held near its highest level since {K['ep_since']}",
+                   "Share of Americans aged 25 to 54 with a job, monthly", [dict(x=_x(e), y=list(e.values), color=BLUE)],
+                   f"U.S. Bureau of Labor Statistics via FRED (LNS12300060), through {e.index[-1]:%B %Y}",
+                   end_labels=False, yfmt="{:.0f}%", xfmt="{:.0f}", ylim=(68, 84),
+                   notes=[dict(text=f"{e.index[-1]:%b %Y}: {e.iloc[-1]:.1f}%", xy=(_x(e)[-1], e.iloc[-1]),
+                               xytext=(_x(e)[-1] - 14, 82.8), color=BLUE, bold=True)])
 
 
 def build():
@@ -210,7 +214,7 @@ def build():
                 fed=federal_jobs(), dis=disability_earnings(),
                 perm=str(OUT / "reshare_rattner_permits.png"), mob=map_mobile(),
                 cus=customs(), quin=quintiles(),
-                hs=map_no_hs(), intr=interest(),
+                hs=map_no_hs(), intr=employment(),
                 debt=str(OUT / "reshare_rattner_household_debt.png"), give=str(OUT / "individual_donations_share.png"))
 
 
@@ -279,17 +283,18 @@ In {cname(k['hs_hi'])}, {k['hs_hi_v']:.0f}% of adults never finished high school
 
 In {k['hs_n20']} counties, at least 1 in 5 adults doesn't have a diploma. Texas alone has {k['hs_tx']} of them.""",
         "County map; ACS 5-year educational attainment.", "map: ACS 5-year counties")
-    add("Incomes", ch["intr"], f"""
-Americans are now paying ${k['int_now']:,.0f} billion a year in interest on credit cards, car loans, student loans and other non-mortgage debt. In 2019 it was ${k['int_19']:,.0f} billion.
+    add("Employment", ch["intr"], f"""
+In some good news, {k['ep']:.1f}% of Americans aged 25 to 54 have a job, and it's been around that level since 2023. Before that, the last time it was this high was {k['ep_since']}.
 
-The average interest rate on a credit card is {k['cc']:.1f}%.""",
-        "BEA personal interest payments; not adjusted for inflation, labeled on the chart.", "big stat: BEA")
+The record is {k['ep_max']:.1f}% in {k['ep_max_y']}, so there's still some room to grow.""",
+        "BLS prime-age employment rate; replaces the non-mortgage interest note, which repeated the Dec 20 note.",
+        "new chart: BLS")
     # Sun Jan 10
     add("Incomes", ch["debt"], """
 Household debt is the smallest share of the economy since 1998, in this chart from @[Steve Rattner](1658881), mostly because incomes and prices have grown faster than borrowing.
 
 A smaller total doesn't help much if you're one of the families paying 21% on a credit card balance.""",
-        "Reshare: Rattner (Dec 21); pairs with Saturday's interest note.", "reshare: Steve Rattner")
+        "Reshare: Rattner (Dec 21).", "reshare: Steve Rattner")
     add("Incomes", ch["give"], """
 In 1984, individuals gave 80% of all the money donated to charity in America and foundations gave 7%. By 2024, individuals gave 66% and foundations 19%.
 
